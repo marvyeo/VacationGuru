@@ -347,9 +347,9 @@
   },
   {
    "category": "car",
-   "title": "Day 2 car or charter with child seat (28 Dec)",
-   "booked": false,
-   "notes": "Choose: 1-day rental (Lotte Rent-a-Car has an airport desk and English contracts and navigation; Jeju OK Rent-a-Car is another option) or a private charter. Needs an IDP for a rental. Confirm the child seat in writing with Cobae's age, height and weight."
+   "title": "Day 2 car with Jeju Angelcar (28 Dec)",
+   "booked": true,
+   "notes": "Booked with Jeju Angelcar. Enter reference, cost, pickup place and time, and whether it is a self-drive rental or a charter. Confirm the child seat in writing with Cobae's age, height and weight. A self-drive rental needs an IDP."
   },
   {
    "category": "other",
@@ -377,13 +377,13 @@
   },
   {
    "group": "Bookings",
-   "text": "Decide: 1-day rental or private charter for 28 Dec (taxis cover every other day)",
-   "due": "2026-11-30"
+   "text": "Check the Jeju Angelcar confirmation: self-drive or charter, pickup place and time, child seat (taxis cover every other day)",
+   "due": "2026-12-12"
   },
   {
    "group": "Bookings",
-   "text": "Book the Day 2 car or charter with a child seat; get the seat confirmed in writing",
-   "due": "2026-12-05",
+   "text": "Get the Jeju Angelcar child seat confirmed in writing (Cobae's age, height, weight)",
+   "due": "2026-12-12",
    "booking": "Day 2 car"
   },
   {
@@ -404,8 +404,8 @@
   },
   {
    "group": "Documents",
-   "text": "If renting: apply for an International Driving Permit at AA Singapore (about S$20; bring the physical IDP, Singapore licence and passport; online can take up to 10 working days, walk-in is same day)",
-   "due": "2026-12-04"
+   "text": "If Jeju Angelcar is self-drive: apply for an International Driving Permit at AA Singapore (about S$20; bring the physical IDP, Singapore licence and passport; online can take up to 10 working days, walk-in is same day)",
+   "due": "2026-12-20"
   },
   {
    "group": "Documents",
@@ -440,7 +440,7 @@
   {
    "group": "Check closer to the day",
    "text": "Optional: check whether Jeju Dinosaur Land is open (one listing says no longer operating) and whether 9.81 Park has a Pokemon package",
-   "due": "2026-12-01"
+   "due": "2026-12-15"
   },
   {
    "group": "Pack and prepare",

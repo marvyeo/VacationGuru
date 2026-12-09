@@ -1,7 +1,7 @@
 # VacationGuru — Project State
 
-> **Next chat name: `VacationGuru ver 7`**
-> Claude: your FIRST reply in a new chat must start with "Rename this chat to: **VacationGuru ver 7**" (you can't rename chats yourself). In your first commit this session, bump the number here by 1.
+> **Next chat name: `VacationGuru ver 8`**
+> Claude: your FIRST reply in a new chat must start with "Rename this chat to: **VacationGuru ver 8**" (you can't rename chats yourself). In your first commit this session, bump the number here by 1.
 
 **State version:** 3 (ver 1 written 2026-10-20 in "Life Plan Roadmap ver 2"; moved into the repo 2026-10-22 by "Life Plan Roadmap ver 3")
 **Where this lives:** `PROJECT_STATE.md` in the repo. New chats `git pull` and read it; no uploads needed.
@@ -92,6 +92,7 @@ A single-file trip planner (vanilla JS, Tailwind CDN, Playfair Display and Inter
 | Perth import | ✅ Marvin confirmed `imports/perth-2026.json` was imported into the app (2026-10-24). |
 | Ecosystem lessons | ✅ Already in the code: direct Drive `fetch()`, `res.ok` checks, 401 reconnect. ❌ Not yet: PWA files (`manifest.json`, `sw.js`, icons), iPhone redirect sign-in fallback, multi-device merge. |
 | Jeju import | ✅ `imports/jeju-2026.json` rebuilt 2026-11-13 (ver 6, second pass): 4 days, 38 stops, 8 bookings (flights, Best Western Jeju Hotel and Singlife insurance marked booked; car/charter, transfers and two attraction tickets unbooked), 18 checklist items with due dates. Checked against the import rules with a script, not run through the app. ⏳ Marvin has NOT imported it yet (he confirmed), so this file replaces the earlier version. Travellers: Marvin, Caroline, Cobae. **Insurance policy number left out on purpose because the repo is public: Marvin types it into the app.** Plan: Day 2 snow (1100 Altitude Wetland) is the only car/charter day; Days 1, 3, 4 are taxi days in the Jeju City cluster. Hello Kitty Island, Forest Safari and Eco Land are optional trip-notes only. |
+| Jeju car (2026-12-09) | ✅ Marvin booked the Day 2 car with **Jeju Angelcar**. `jeju-2026.json` is the one to import; `jeju-2026-nocar.json` is now unused. Still unknown: self-drive vs charter, pickup place/time, cost, reference, child seat confirmation. |
 | Seed data | Perth & Margaret River, 2–8 Nov 2026, 7 days. Travellers: Marvin, Caroline, Cobae (toddler) and a guest adult. |
 
 **Conclusion:** VacationGuru was built but never deployed or used. The Perth trip was planned and paid outside the app. **Never modify the "Caroline & Marvin Life Planner" Google Sheet**; read it only if Marvin asks.
@@ -162,3 +163,4 @@ Don't deploy VacationGuru for Perth; the trip is fully settled outside the app. 
 - **ver 6 (2026-11-13, later):** `jeju-2026.json` now has a nap of at least 2 hours from about 14:00 each day (Day 1 after check-in, Day 4 via late check-out/day room/car fallback), a Yongduam stop on Day 3 and a nap-plan checklist item. Not run through the app.
 - **ver 6 (2026-11-18):** Jeju split into two imports: `jeju-2026.json` (WITH car: Day 2 1100 Altitude Wetland by rental/charter) and new `jeju-2026-nocar.json` (taxis only: Sumokwon moved to Day 2, Day 3 adds Jungang Underground / Chilseong-ro / Tapdong shopping stroll, no car booking, IDP or snow-road checklist items). Shopping map shown in chat only. Not run through the app.
 - **ver 6 (2026-11-20):** Perth moved to 5-12 May 2027 (original 2-8 Nov 2026 never happened). New `imports/perth-2027.json` (id `perth-2027`): same 7 days and 100 stops on 5-10 May and 12 May, plus a blank spare day on 11 May because the new window is 8 days. Trip is probably locked in the app (no Edit, no unlock), so it imports as a new trip; bookings, checklist and notes stay on the old trip. Not run through the app.
+- **ver 7 (2026-12-09):** Marvin booked the Day 2 car with Jeju Angelcar. `jeju-2026.json`: car booking marked booked and renamed, checklist reworded to "confirm the Angelcar details", overdue due dates moved to 12-12 / 12-15 / 12-20. Not run through the app. Next chat name bumped to ver 8.
