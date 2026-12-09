@@ -30,6 +30,8 @@
 
 **4. Chat naming.** Use the **Next chat name** line at the top of this file; tell Marvin in the first reply, then bump it.
 
+**5. Never assume distances or travel times.** Check a real source (map or routing service) before writing any distance, drive time or taxi fare into a trip file. If a check is not possible, write "not checked" in the stop note and tell Marvin. (Rule from Marvin, 2026-12-09. Naver and Kakao Maps and the common routing sites are blocked from the cloud container, so Marvin checks in Naver Map unless the network is opened.)
+
 ---
 
 ## 0. Instructions for the New Chat (read first)
@@ -166,3 +168,4 @@ Don't deploy VacationGuru for Perth; the trip is fully settled outside the app. 
 - **ver 7 (2026-12-09):** Marvin booked the Day 2 car with Jeju Angelcar. `jeju-2026.json`: car booking marked booked and renamed, checklist reworded to "confirm the Angelcar details", overdue due dates moved to 12-12 / 12-15 / 12-20. Not run through the app. Next chat name bumped to ver 8.
 - **ver 7 (2026-12-09, later):** Jeju rental is self-drive, 27 Dec 10:30 to 30 Dec 16:30. `jeju-2026.json` now uses the car every day (taxis replaced), Day 1 pickup 10:30, Day 4 return by 16:30 with the nap moved to 13:30-15:30 and leave hotel 16:00, airport transfers booking removed, trip notes and checklist rewritten, IDP item reworded to "collect when delivered". Links checked with a script; not run through the app.
 - **ver 7 (2026-12-09, later still):** Marvin confirmed the car is picked up and returned at 171-1 Doryeong-ro (city office). `jeju-2026.json` now says "rental car all trip" in the name, trip notes and day titles; Day 1 adds a taxi from the airport to the office before the 10:30 pickup; Day 4 returns the car by 16:30 then a taxi to the airport. Deleted `jeju-2026-nocar.json` as Marvin asked. Links checked by script; not run through the app.
+- **ver 7 (2026-12-09, last):** Added Session Rule 5: never assume distances or travel times. Jeju times and fares in `jeju-2026.json` (airport to car office, office to hotel, Day 4 16:00 departure) are NOT route-checked yet.
