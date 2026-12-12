@@ -30,7 +30,7 @@
      "type": "transport",
      "start": "09:30",
      "title": "Land at Jeju Airport; immigration and bags",
-     "notes": "Fill in the e-Arrival Card beforehand. Buy a T-money card at the airport CU or 7-Eleven (for the taxi to the car office).",
+     "notes": "Fill in the e-Arrival Card beforehand. Buy a T-money card at the airport CU or 7-Eleven (for the taxi to the car office). Submit the e-Arrival Card on 24-26 Dec, not before: it is valid only within 72 hours before arrival.",
      "bookings": [
       "Flight SIN to CJU"
      ]
@@ -196,7 +196,7 @@
      "type": "activity",
      "start": "10:45",
      "title": "Sumokwon Theme Park (Yeon-dong): Ice Museum, trick art, 5D theatre",
-     "notes": "The Ice Museum is kept near -5 C all year, so it is a second chance at ice and an ice slide if the 1100 road had no snow. Bring warm clothes. Hours conflict between sources (09:00-19:00 with last entry 18:00, or longer): confirm. No stroller rental. Some rides may have age limits: check for Cobae.",
+     "notes": "The Ice Museum is kept near -5 C all year, so it is a second chance at ice and an ice slide if the 1100 road had no snow. Bring warm clothes. Hours: 09:00-19:00 daily with last entry 18:00 (several sources, checked 12 Dec 2026; phone +82-64-742-3700). No stroller rental. Some rides may have age limits: check for Cobae. Ticket price not found: compare Trazy and the gate price. Entry can be bought on the day.",
      "link": "https://www.trazy.com/experience/detail/jeju-sumokwon-theme-park-entrance-ticket",
      "bookings": [
       "Sumokwon Theme Park"
@@ -259,7 +259,7 @@
      "type": "activity",
      "start": "09:00",
      "title": "Nohyeong Supermarket: immersive indoor media-art exhibition",
-     "notes": "It is an art exhibition, not a grocery store. Open 09:00-19:00, last entry 18:00, no re-entry, parking available. Children under 36 months enter free (bring proof of age); strollers have restrictions. A cafe (Nohyeong Dabang) and gift shop are inside.",
+     "notes": "It is an art exhibition, not a grocery store. Open 09:00-19:00, last entry 18:00, no re-entry, parking available. Children under 36 months enter free (bring proof of age); strollers have restrictions. A cafe (Nohyeong Dabang) and gift shop are inside. Checked 12 Dec 2026: most sources say 09:00-19:00, last entry 18:00 (one lists 09:00-20:10 with an evening show, and Monday closed; 30 Dec is a Wednesday). Children under 36 months are free with proof of age (bring passports). Stroller use is restricted, so carry Cobae or use a carrier. Phone +82-64-713-1888.",
      "link": "https://www.trvlogue.com/en/nohyeong-supermarket-jeju-indoor",
      "bookings": [
       "Nohyeong Supermarket"
@@ -387,18 +387,18 @@
   {
    "group": "Bookings",
    "text": "Check the Jeju Angelcar confirmation: pickup and return at 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea (27 Dec 10:30, 30 Dec 16:30), fuel policy, insurance, child seat",
-   "due": "2026-12-12"
+   "due": "2026-12-14"
   },
   {
    "group": "Bookings",
    "text": "Get the Jeju Angelcar child seat confirmed in writing (Cobae's age, height, weight)",
-   "due": "2026-12-12",
+   "due": "2026-12-14",
    "booking": "Jeju Angelcar"
   },
   {
    "group": "Bookings",
    "text": "Nap plan for 30 Dec: ask the hotel for late check-out (to about 16:00) or a day room; if refused, nap in the rental car before returning it by 16:30",
-   "due": "2026-12-05"
+   "due": "2026-12-15"
   },
   {
    "group": "Bookings",
@@ -412,13 +412,17 @@
   },
   {
    "group": "Documents",
-   "text": "Confirm the Singapore passport K-ETA exemption covers 27-30 Dec",
-   "due": "2026-12-15"
+   "text": "Rental desk documents: passport, physical book-type International Driving Permit (a digital one is not accepted), Singapore driving licence, and a credit card in the main driver's name. Ask Jeju Angelcar if they need anything else (minimum licence age or years held)",
+   "due": "2026-12-20"
   },
   {
    "group": "Documents",
-   "text": "Fill in the Korea e-Arrival Card (check how early it opens)",
-   "due": "2026-12-20"
+   "text": "K-ETA: Singapore passports are exempt for arrivals in 2026 (Korea MOFA Singapore page, checked 12 Dec 2026), so 27 Dec is covered. Re-check only if the dates change"
+  },
+  {
+   "group": "Documents",
+   "text": "Fill in the Korea e-Arrival Card for all 3 travellers at e-arrivalcard.go.kr. It is valid only within 72 hours before arrival (arrival 27 Dec 09:30 Korea time, so from 24 Dec about 09:30); an earlier submission lapses and must be redone for free",
+   "due": "2026-12-26"
   },
   {
    "group": "Documents",
@@ -432,8 +436,8 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Confirm Sumokwon Theme Park hours and Nohyeong Supermarket hours (sources conflict or are old)",
-   "due": "2026-12-20"
+   "text": "Sumokwon and Nohyeong hours checked on 12 Dec (09:00-19:00, last entry 18:00): re-check 2 days before and confirm prices on Trazy or at the gate",
+   "due": "2026-12-24"
   },
   {
    "group": "Check closer to the day",
