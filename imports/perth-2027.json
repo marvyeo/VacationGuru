@@ -51,8 +51,9 @@
      "start": "14:45",
      "title": "Check in; settle into apartment",
      "bookings": [
-      "Adina Barrack Plaza, 2–5"
-     ]
+      "Barrack Plaza, 5–6 May"
+     ],
+     "notes": "Booked 5–6 May (1 night) via Trip.com."
     },
     {
      "type": "shopping",
@@ -167,7 +168,7 @@
      "bookings": [
       "Margaret River Resort"
      ],
-     "notes": "Stay is now Thu 6 to Sat 8 May (2 nights). Amend the booking."
+     "notes": "Booked 6–8 May (2 nights) via Trip.com."
     },
     {
      "type": "rest",
@@ -324,14 +325,17 @@
     {
      "type": "transport",
      "start": "14:40",
-     "title": "Drive to Fremantle accommodation (to be booked)",
+     "title": "Drive to Quest Fremantle",
      "notes": "Travel time not checked."
     },
     {
      "type": "accommodation",
      "start": "15:05",
-     "title": "Check in at Fremantle accommodation; rest",
-     "notes": "Not booked yet: Sat 8, Sun 9 and Mon 10 nights in Fremantle (3 nights), checking out Tue 11."
+     "title": "Check in at Quest Fremantle; rest",
+     "notes": "Booked 8–10 May (2 nights) via Agoda. Check-in time not checked.",
+     "bookings": [
+      "Quest Fremantle"
+     ]
     },
     {
      "type": "dining",
@@ -371,7 +375,7 @@
     {
      "type": "rest",
      "start": "14:00",
-     "title": "Toddler nap / rest at accommodation"
+     "title": "Toddler nap / rest at Quest Fremantle"
     },
     {
      "type": "activity",
@@ -394,7 +398,11 @@
     {
      "type": "dining",
      "start": "07:15",
-     "title": "Breakfast at Fremantle accommodation (self-catered)"
+     "title": "Breakfast at Quest Fremantle (self-catered); pack and check out",
+     "notes": "Quest checkout is the morning of Mon 10 and the ferry is 09:30. Ask Quest about holding bags; otherwise bags stay in the car at Victoria Quay (not checked). Check-out time not checked.",
+     "bookings": [
+      "Quest Fremantle"
+     ]
     },
     {
      "type": "transport",
@@ -479,8 +487,17 @@
     {
      "type": "transport",
      "start": "14:45",
-     "title": "Back to Fremantle accommodation",
-     "notes": "Distance and time not checked."
+     "title": "Drive to Adina Barrack Plaza, Perth CBD",
+     "notes": "Travel time not checked."
+    },
+    {
+     "type": "accommodation",
+     "start": "15:30",
+     "title": "Check in at Adina Barrack Plaza; rest",
+     "notes": "Booked 10–12 May (2 nights) via Trip.com. Check-in time not checked.",
+     "bookings": [
+      "Barrack Plaza, 10–12 May"
+     ]
     },
     {
      "type": "dining",
@@ -496,34 +513,22 @@
    "stops": [
     {
      "type": "transport",
-     "start": "07:30",
-     "title": "Check out of Fremantle; drive to Adina, Perth CBD",
-     "notes": "Travel time not checked."
-    },
-    {
-     "type": "accommodation",
-     "start": "08:15",
-     "title": "Drop bags at Adina; ask for early check-in (needed for the 13:30 nap)",
-     "notes": "Adina stay is Tue 11 to Wed 12 (1 night). Amend the booking."
-    },
-    {
-     "type": "transport",
-     "start": "08:30",
+     "start": "08:00",
      "title": "Leave hotel; walk to Petition Kitchen"
     },
     {
      "type": "dining",
-     "start": "08:40",
+     "start": "08:10",
      "title": "Breakfast at Petition Kitchen"
     },
     {
      "type": "transport",
-     "start": "09:20",
-     "title": "Walk back to hotel; get the car"
+     "start": "09:00",
+     "title": "Walk back to hotel; collect car"
     },
     {
      "type": "transport",
-     "start": "09:30",
+     "start": "09:20",
      "title": "Drive to Perth Zoo"
     },
     {
@@ -661,6 +666,36 @@
      "title": "Arrive in Singapore"
     }
    ]
+  }
+ ],
+ "bookings": [
+  {
+   "category": "stay",
+   "title": "Adina Apartment Hotel Perth Barrack Plaza, 5–6 May (Trip.com)",
+   "bookedVia": "Trip.com",
+   "booked": true,
+   "notes": "1 night. Enter reference and cost."
+  },
+  {
+   "category": "stay",
+   "title": "Margaret River Resort, 6–8 May (Trip.com)",
+   "bookedVia": "Trip.com",
+   "booked": true,
+   "notes": "2 nights. Enter reference and cost."
+  },
+  {
+   "category": "stay",
+   "title": "Quest Fremantle, 8–10 May (Agoda)",
+   "bookedVia": "Agoda",
+   "booked": true,
+   "notes": "2 nights. Enter reference and cost."
+  },
+  {
+   "category": "stay",
+   "title": "Adina Apartment Hotel Perth Barrack Plaza, 10–12 May (Trip.com)",
+   "bookedVia": "Trip.com",
+   "booked": true,
+   "notes": "2 nights. Enter reference and cost."
   }
  ]
 }
