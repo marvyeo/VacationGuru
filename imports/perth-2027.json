@@ -93,105 +93,6 @@
   },
   {
    "date": "2027-05-06",
-   "title": "Perth — Zoo & Kings Park",
-   "stops": [
-    {
-     "type": "transport",
-     "start": "08:00",
-     "title": "Leave hotel; walk to Petition Kitchen"
-    },
-    {
-     "type": "dining",
-     "start": "08:10",
-     "title": "Breakfast at Petition Kitchen"
-    },
-    {
-     "type": "transport",
-     "start": "09:00",
-     "title": "Walk back to hotel; collect car"
-    },
-    {
-     "type": "transport",
-     "start": "09:20",
-     "title": "Drive to Perth Zoo"
-    },
-    {
-     "type": "activity",
-     "start": "09:35",
-     "title": "Perth Zoo",
-     "bookings": [
-      "Perth Zoo"
-     ]
-    },
-    {
-     "type": "transport",
-     "start": "12:00",
-     "title": "Drive to The Little Banksia, Kensington"
-    },
-    {
-     "type": "dining",
-     "start": "12:10",
-     "title": "Lunch at The Little Banksia"
-    },
-    {
-     "type": "transport",
-     "start": "13:10",
-     "title": "Drive back to Adina Hotel"
-    },
-    {
-     "type": "rest",
-     "start": "13:30",
-     "title": "Toddler nap / rest"
-    },
-    {
-     "type": "transport",
-     "start": "16:00",
-     "title": "Drive to Kings Park (Wadjuk Carpark)"
-    },
-    {
-     "type": "activity",
-     "start": "16:15",
-     "title": "Lotterywest Federation Walkway (one-way)"
-    },
-    {
-     "type": "activity",
-     "start": "16:35",
-     "title": "Boab Tree (Gija Boab)"
-    },
-    {
-     "type": "activity",
-     "start": "16:45",
-     "title": "WA Botanic Garden walk-through"
-    },
-    {
-     "type": "transport",
-     "start": "17:15",
-     "title": "Drive to May Drive Parkland"
-    },
-    {
-     "type": "activity",
-     "start": "17:25",
-     "title": "May Drive Parkland (Dinosaur Playground)"
-    },
-    {
-     "type": "transport",
-     "start": "18:00",
-     "title": "Drive to Ribs Lane, Subiaco"
-    },
-    {
-     "type": "dining",
-     "start": "18:10",
-     "title": "Dinner at Ribs Lane, Subiaco"
-    },
-    {
-     "type": "transport",
-     "start": "19:30",
-     "title": "Drive back to Adina Hotel"
-    }
-   ]
-  },
-  {
-   "date": "2027-05-07",
    "title": "Perth → Margaret River",
    "stops": [
     {
@@ -266,7 +167,7 @@
      "bookings": [
       "Margaret River Resort"
      ],
-     "notes": "Stay is now Fri 7 to Sun 9 May (2 nights). Amend the booking."
+     "notes": "Stay is now Thu 6 to Sat 8 May (2 nights). Amend the booking."
     },
     {
      "type": "rest",
@@ -291,63 +192,61 @@
    ]
   },
   {
-   "date": "2027-05-08",
-   "title": "Margaret River: farmers market, Jewel Cave, Glenarty Road, Boranup Forest",
+   "date": "2027-05-07",
+   "title": "Margaret River: Jewel Cave, Glenarty Road, Boranup Forest",
    "stops": [
     {
      "type": "transport",
-     "start": "07:15",
-     "title": "Drive to the farmers market",
-     "notes": "Travel time from the resort not checked: look it up in Naver Map, Google Maps or Apple Maps before fixing the 07:15 start."
+     "start": "07:45",
+     "title": "Walk to Drift Cafe"
     },
     {
-     "type": "shopping",
-     "start": "07:30",
-     "title": "Margaret River Farmers Market (Saturdays only, 07:30-11:30): breakfast from the stalls",
-     "notes": "Margaret River Education Campus, Lot 272 Bussell Highway. Arrive early. No dogs. Hours from the official Margaret River tourism site; confirm closer to the day."
+     "type": "dining",
+     "start": "07:50",
+     "title": "Breakfast at Drift Cafe"
     },
     {
      "type": "transport",
-     "start": "09:30",
+     "start": "08:30",
      "title": "Drive to Jewel Cave, Augusta"
     },
     {
      "type": "activity",
-     "start": "10:30",
+     "start": "09:30",
      "title": "Jewel Cave guided tour",
      "bookings": [
       "Jewel Cave"
      ],
-     "notes": "Moved to Sat 8 May after the market. Check the booked tour time; Jewel Cave to Margaret River travel time not checked."
+     "notes": "Check the booked tour time. Travel time from the resort not checked."
     },
     {
      "type": "transport",
-     "start": "11:30",
+     "start": "10:30",
      "title": "Drive to Glenarty Road, Karridale"
     },
     {
      "type": "activity",
-     "start": "11:45",
+     "start": "10:45",
      "title": "Glenarty Road — wine tasting, farm/garden walk, lunch (kids' feast)"
     },
     {
      "type": "transport",
-     "start": "14:30",
+     "start": "13:30",
      "title": "Drive to Boranup Forest"
     },
     {
      "type": "activity",
-     "start": "14:50",
+     "start": "13:50",
      "title": "Boranup Forest — karri trees, kangaroo spotting, Boranup Gallery"
     },
     {
      "type": "transport",
-     "start": "15:20",
+     "start": "14:20",
      "title": "Drive to Margaret River Resort"
     },
     {
      "type": "rest",
-     "start": "15:45",
+     "start": "14:45",
      "title": "Rest / resort pool & playground, or main street stroll"
     },
     {
@@ -368,18 +267,20 @@
    ]
   },
   {
-   "date": "2027-05-09",
-   "title": "Margaret River → Fremantle → Perth",
+   "date": "2027-05-08",
+   "title": "Farmers market, then Margaret River → Bunbury → Fremantle",
    "stops": [
     {
      "type": "transport",
-     "start": "07:45",
-     "title": "Walk to Drift Cafe"
+     "start": "07:15",
+     "title": "Drive to the farmers market",
+     "notes": "Travel time from the resort not checked: look it up in a map app before fixing the 07:15 start."
     },
     {
-     "type": "dining",
-     "start": "07:50",
-     "title": "Breakfast at Drift Cafe"
+     "type": "shopping",
+     "start": "07:30",
+     "title": "Margaret River Farmers Market (Saturdays only, 07:30-11:30): breakfast from the stalls",
+     "notes": "Margaret River Education Campus, Lot 272 Bussell Highway. Arrive early. No dogs. Hours from the official Margaret River tourism site; confirm closer to the day."
     },
     {
      "type": "accommodation",
@@ -418,58 +319,88 @@
      "type": "shopping",
      "start": "14:00",
      "title": "Fremantle Markets",
-     "notes": "Fremantle Markets open Friday to Sunday only (not Monday), which is why this stop moved to Sunday. Hours vary by source: confirm on fremantlemarkets.com.au."
+     "notes": "Fremantle Markets open Friday to Sunday only (not Monday); hours vary by source, confirm on fremantlemarkets.com.au."
     },
     {
      "type": "transport",
      "start": "14:40",
-     "title": "Drive to Adina CBD"
+     "title": "Drive to Fremantle accommodation (to be booked)",
+     "notes": "Travel time not checked."
     },
     {
      "type": "accommodation",
      "start": "15:05",
-     "title": "Check in; rest",
-     "bookings": [
-      "Adina Barrack Plaza, 7–8"
-     ]
-    },
-    {
-     "type": "shopping",
-     "start": "16:00",
-     "title": "Shopping (Kmart/Myer/David Jones, Hay St Mall)",
-     "notes": "Sunday trading hours for city stores not checked: confirm before relying on this stop."
-    },
-    {
-     "type": "transport",
-     "start": "17:10",
-     "title": "Walk back to hotel; rest"
-    },
-    {
-     "type": "transport",
-     "start": "18:30",
-     "title": "Walk to BamBamBoo"
+     "title": "Check in at Fremantle accommodation; rest",
+     "notes": "Not booked yet: Sat 8, Sun 9 and Mon 10 nights in Fremantle (3 nights), checking out Tue 11."
     },
     {
      "type": "dining",
-     "start": "18:40",
-     "title": "Dinner at BamBamBoo",
+     "start": "18:00",
+     "title": "Dinner in Fremantle (choose a place)",
+     "notes": "Not chosen yet."
+    }
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "title": "Fremantle day (ideas, nothing booked)",
+   "stops": [
+    {
+     "type": "dining",
+     "start": "08:00",
+     "title": "Breakfast at a South Terrace cafe, Fremantle",
+     "notes": "Place not chosen. Hours not checked."
+    },
+    {
+     "type": "activity",
+     "start": "09:30",
+     "title": "Playground or foreshore walk (Bathers Beach / Esplanade)",
+     "notes": "Not verified: check the playground and what is open on a Sunday in a map app."
+    },
+    {
+     "type": "shopping",
+     "start": "11:00",
+     "title": "Fremantle Markets (open Sunday)",
+     "notes": "Hours vary by source; confirm on fremantlemarkets.com.au."
+    },
+    {
+     "type": "dining",
+     "start": "12:30",
+     "title": "Lunch in Fremantle (choose a place)"
+    },
+    {
+     "type": "rest",
+     "start": "14:00",
+     "title": "Toddler nap / rest at accommodation"
+    },
+    {
+     "type": "activity",
+     "start": "16:00",
+     "title": "Free afternoon: Fremantle Prison, Round House or Maritime Museum (pick one)",
+     "notes": "Opening times and toddler suitability not checked."
+    },
+    {
+     "type": "dining",
+     "start": "18:00",
+     "title": "Dinner in Fremantle (choose a place)",
      "notes": "Sunday 9 May is Mother's Day in Australia, so book ahead."
     }
    ]
   },
   {
    "date": "2027-05-10",
-   "title": "Perth — Rottnest Island",
+   "title": "Fremantle — Rottnest Island",
    "stops": [
     {
      "type": "dining",
      "start": "07:15",
-     "title": "Breakfast at Adina (self-catered)"
+     "title": "Breakfast at Fremantle accommodation (self-catered)"
     },
     {
      "type": "transport",
      "start": "07:45",
-     "title": "Drive to Victoria Quay parking, Fremantle"
+     "title": "Go to Victoria Quay, Fremantle (parking or walk)",
+     "notes": "Distance and time from the accommodation not checked."
     },
     {
      "type": "transport",
@@ -548,23 +479,125 @@
     {
      "type": "transport",
      "start": "14:45",
-     "title": "Drive back to Adina Hotel"
+     "title": "Back to Fremantle accommodation",
+     "notes": "Distance and time not checked."
     },
     {
      "type": "dining",
      "start": "18:00",
-     "title": "Dinner at Light Years, Mitchell's Buildings"
+     "title": "Dinner at Light Years, Mitchell's Buildings",
+     "notes": "Location relative to Fremantle not checked."
     }
    ]
   },
   {
    "date": "2027-05-11",
-   "title": "Spare day (nothing planned yet)",
+   "title": "Perth CBD — Zoo & Kings Park",
    "stops": [
     {
+     "type": "transport",
+     "start": "07:30",
+     "title": "Check out of Fremantle; drive to Adina, Perth CBD",
+     "notes": "Travel time not checked."
+    },
+    {
+     "type": "accommodation",
+     "start": "08:15",
+     "title": "Drop bags at Adina; ask for early check-in (needed for the 13:30 nap)",
+     "notes": "Adina stay is Tue 11 to Wed 12 (1 night). Amend the booking."
+    },
+    {
+     "type": "transport",
+     "start": "08:30",
+     "title": "Leave hotel; walk to Petition Kitchen"
+    },
+    {
+     "type": "dining",
+     "start": "08:40",
+     "title": "Breakfast at Petition Kitchen"
+    },
+    {
+     "type": "transport",
+     "start": "09:20",
+     "title": "Walk back to hotel; get the car"
+    },
+    {
+     "type": "transport",
+     "start": "09:30",
+     "title": "Drive to Perth Zoo"
+    },
+    {
+     "type": "activity",
+     "start": "09:35",
+     "title": "Perth Zoo",
+     "bookings": [
+      "Perth Zoo"
+     ]
+    },
+    {
+     "type": "transport",
+     "start": "12:00",
+     "title": "Drive to The Little Banksia, Kensington"
+    },
+    {
+     "type": "dining",
+     "start": "12:10",
+     "title": "Lunch at The Little Banksia"
+    },
+    {
+     "type": "transport",
+     "start": "13:10",
+     "title": "Drive back to Adina Hotel"
+    },
+    {
      "type": "rest",
-     "start": "09:00",
-     "title": "Free day: add plans here (original trip was 7 days, new dates are 8)"
+     "start": "13:30",
+     "title": "Toddler nap / rest"
+    },
+    {
+     "type": "transport",
+     "start": "16:00",
+     "title": "Drive to Kings Park (Wadjuk Carpark)"
+    },
+    {
+     "type": "activity",
+     "start": "16:15",
+     "title": "Lotterywest Federation Walkway (one-way)"
+    },
+    {
+     "type": "activity",
+     "start": "16:35",
+     "title": "Boab Tree (Gija Boab)"
+    },
+    {
+     "type": "activity",
+     "start": "16:45",
+     "title": "WA Botanic Garden walk-through"
+    },
+    {
+     "type": "transport",
+     "start": "17:15",
+     "title": "Drive to May Drive Parkland"
+    },
+    {
+     "type": "activity",
+     "start": "17:25",
+     "title": "May Drive Parkland (Dinosaur Playground)"
+    },
+    {
+     "type": "transport",
+     "start": "18:00",
+     "title": "Drive to Ribs Lane, Subiaco"
+    },
+    {
+     "type": "dining",
+     "start": "18:10",
+     "title": "Dinner at Ribs Lane, Subiaco"
+    },
+    {
+     "type": "transport",
+     "start": "19:30",
+     "title": "Drive back to Adina Hotel"
     }
    ]
   },
