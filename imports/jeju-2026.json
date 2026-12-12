@@ -2,7 +2,7 @@
  "format": "vacationguru-trip",
  "version": 1,
  "id": "jeju-2026",
- "name": "Jeju (rental car all trip: toddler, snow, cafes & food)",
+ "name": "Jeju (rental car: tangerines, bakeries, lights, food)",
  "destination": "Jeju Island, South Korea",
  "start": "2026-12-27",
  "end": "2026-12-30",
@@ -10,9 +10,10 @@
   "toddler",
   "kid-friendly",
   "cafes",
+  "bakeries",
+  "tangerine-picking",
   "japanese-food",
-  "winter",
-  "chill"
+  "winter"
  ],
  "budgetTier": "$$",
  "travellers": [
@@ -20,7 +21,7 @@
   "Caroline",
   "Cobae (toddler, 2.5)"
  ],
- "notes": "CAR ALL TRIP: self-drive rental from Jeju Angelcar for the whole stay, 27 Dec 10:30 to 30 Dec 16:30. Pick up and return at the same place: 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea (in Jeju City, not at the airport). Only the two legs between that office and Jeju Airport are by taxi.\n\nFlights: SIN 02:30 Sun 27 Dec -> CJU 09:30; CJU 19:45 Wed 30 Dec -> SIN 01:15 Thu 31 Dec. Hotel: Best Western Jeju Hotel, 27 Doryeong-ro, Nohyeong-dong (check-in from 15:00, check-out by 11:00, free on-site parking, luggage storage). Cobae cannot eat raw food: sashimi and sushi are for the adults, so every raw-fish meal needs a cooked option for him (noted on each stop).\n\nGETTING AROUND (decided): you have the rental car throughout the trip, 3 days 6 hours. Pickup and return: 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea. Marvin's International Driving Permit is applied for and must arrive before 27 Dec; carry it with the Singapore licence and passport. Free parking at the hotel. Day 1: taxi from the airport to the office, collect the car from 10:30. Day 4: return the car by 16:30, then taxi to the airport (flight 19:45). Confirm the child seat in writing with Cobae's age, height and weight. Use Naver Map or Kakao Map for navigation; parking at Dongmun Market and the Halla Arboretum is limited, so allow extra time.\n\nOPTIONAL OUTINGS (easy with the car, but each one replaces a planned stop): Hello Kitty Island + Camellia Hill (Andeok, indoor backup if the 1100 road is closed), Forest Safari (dinosaur walkway, Jocheon), Eco Land (train, Jocheon). Jeju Dinosaur Land (Aewol) is listed as no longer operating on one site and still sold on another: verify before planning. Snow is a bonus, not the plan; the 1100 and 5.16 roads can close.",
+ "notes": "CAR ALL TRIP: self-drive rental from Jeju Angelcar for the whole stay, 27 Dec 10:30 to 30 Dec 16:30. Pick up and return at the same place: 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea (in Jeju City, not at the airport). Only the two legs between that office and Jeju Airport are by taxi.\n\nFlights: SIN 02:30 Sun 27 Dec -> CJU 09:30; CJU 19:45 Wed 30 Dec -> SIN 01:15 Thu 31 Dec. Hotel: Best Western Jeju Hotel, 27 Doryeong-ro, Nohyeong-dong (check-in from 15:00, check-out by 11:00, free on-site parking, luggage storage). Cobae cannot eat raw food: sashimi and sushi are for the adults, so every raw-fish meal needs a cooked option for him (noted on each stop).\n\nGETTING AROUND (decided): you have the rental car throughout the trip, 3 days 6 hours. Pickup and return: 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea. Marvin's International Driving Permit is applied for and must arrive before 27 Dec; carry it with the Singapore licence and passport. Free parking at the hotel. Day 1: taxi from the airport to the office, collect the car from 10:30. Day 4: return the car by 16:30, then taxi to the airport (flight 19:45). Confirm the child seat in writing with Cobae's age, height and weight. Use Naver Map or Kakao Map for navigation; parking at Dongmun Market and the Halla Arboretum is limited, so allow extra time.\n\nTHE PLAN (revamped 12 Dec 2026): Day 1 slow arrival. Day 2 tangerine picking (Gyulhyanggi), Halla Arboretum, shopping, Nohyeong Supermarket lights. Day 3 east-coast bakery run (Audrant in Hamdeok, London Bagel Museum in Gujwa, Seogwipean Bakery in Seongsan) with a car nap, then an optional shopping stroll. Day 4 Dongmun Fish Market and Abebe Bakery, check out, return the car, fly. THE THREE EAST-COAST CAFES ARE THE RISK: all drive times are NOT CHECKED (no map access from the planning session), so check hotel to Hamdeok to Gujwa to Seongsan to hotel in Naver Map before locking Day 3, and drop Seogwipean if it is too far.\n\nFOOD PLAN (each meal has alternatives in the stop note): Day 1 lunch PASTA (Papero); Day 1 dinner RAMEN (Yunok Nohyeong); Day 2 lunch KATSU and RICE BOWL (Susuram); Day 2 dinner PIZZA (Nomore Blues); Day 3 lunch bakery bread; Day 3 dinner BLACK PORK (88 Pork); Day 4 lunch SUSHI (Uratchacha). Cobae eats cooked food only.\n\nLEFT OUT of this version: Sumokwon Theme Park, Yongduam, and the 1100 Altitude Wetland snow stop (kept only as an optional add-on to Gyulhyanggi on Day 2). Also not planned: Hello Kitty Island + Camellia Hill (Andeok), Forest Safari, Eco Land, Jeju Dinosaur Land (listed as no longer operating on one site: verify). Camellias in winter bloom at Camellia Hill in Seogwipo (08:30-18:00, 12,000 KRW), which could replace Halla Arboretum if the arboretum has no flowers.",
  "days": [
   {
    "date": "2026-12-27",
@@ -68,15 +69,15 @@
     {
      "type": "dining",
      "start": "12:15",
-     "title": "Lunch at Papero (wood-fired pizza and pasta), Nohyeong-dong",
-     "notes": "Hours not verified: confirm. Backup: Roost Place Nohyeong (tonkatsu to pizza, listed from 9,900 KRW for a medium pizza).",
+     "title": "Lunch (PASTA): Papero, Nohyeong-dong",
+     "notes": "Hours not verified: confirm. Cooked pasta suits Cobae. ALTERNATIVES: Roost Place Nohyeong (tonkatsu to pizza, from 9,900 KRW for a medium pizza), or Casadidonmun (pasta shop in the Dongmun Market youth mall, hours not verified).",
      "link": "https://www.catchtable.net/discovery/top-10-italian-restaurants-in-jeju-city.html"
     },
     {
      "type": "shopping",
      "start": "13:30",
-     "title": "E-Mart Sinjeju: water, snacks, diapers, fruit",
-     "notes": "Listed 0.35 km from the hotel (Trip.com); a guest says within a 5-minute walk. Hours not verified."
+     "title": "E-Mart Sinjeju or Lotte Mart Jeju: water, snacks, diapers, fruit",
+     "notes": "E-Mart is listed 0.35 km from the hotel (Trip.com). Lotte Mart Jeju is listed at 1 Yeonbuk-ro, Jeju-si, 10:00-23:00 (distance from the hotel not checked). WARNING: 27 Dec is the 4th Sunday of December, and Korean large marts often close on the 2nd and 4th Sunday (Jeju branches can differ; not confirmed). If closed, use a convenience store today and shop on Mon 28 at 16:15."
     },
     {
      "type": "accommodation",
@@ -95,8 +96,8 @@
     {
      "type": "dining",
      "start": "17:30",
-     "title": "Early dinner at Yunok Nohyeong (ramen)",
-     "notes": "11:30-20:00; lines at meal times. Cooked ramen suits Cobae.",
+     "title": "Early dinner (RAMEN): Yunok Nohyeong",
+     "notes": "11:30-20:00; lines at meal times. Cooked ramen suits Cobae. ALTERNATIVE: Jeju Ramyeon 2nd Branch (seafood ramen, on the West Coast Road near Jeju Airport, not in Nohyeong; hours not checked).",
      "link": "https://www.catchtable.net/discovery/koreas-10-best-japanese-restaurants-in-jeju-city.html"
     },
     {
@@ -108,7 +109,7 @@
   },
   {
    "date": "2026-12-28",
-   "title": "Snow morning at 1100 Altitude Wetland (rental car)",
+   "title": "Tangerine picking, Halla Arboretum, Nohyeong lights",
    "stops": [
     {
      "type": "dining",
@@ -119,35 +120,32 @@
     {
      "type": "transport",
      "start": "09:00",
-     "title": "Drive up the 1100 road in the rental (child seat fitted)",
-     "notes": "Check road status and the forecast on 26 Dec (Jeju Traffic Information Center). Roads can close and cars may need chains. If closed or no snow, switch to Hello Kitty Island and Camellia Hill (Andeok, indoor), or do Day 3 first. Bring the IDP, Singapore licence and passport. Ask Jeju Angelcar whether the car has winter tyres or chains.",
-     "bookings": [
-      "Jeju Angelcar car rental"
-     ]
+     "title": "Drive to Gyulhyanggi tangerine farm (3118 1100-ro, Nohyeong-dong)",
+     "notes": "Drive time not checked: check it in Naver Map and adjust the start. Free parking."
     },
     {
      "type": "activity",
-     "start": "10:00",
-     "title": "1100 Altitude Wetland: flat 675 m boardwalk in the snow",
-     "notes": "Free, small free car park. About 6-7 C colder than Jeju City. Best on a clear day 10:00-16:00 after a cold spell. Warm hat, gloves, windproof layer.",
-     "link": "https://www.jeju.com/blog/jeju-december-travel-spots"
-    },
-    {
-     "type": "activity",
-     "start": "10:45",
-     "title": "Sit-down sledding on the natural slope on the way",
-     "notes": "Sleds for rent at a stand, about 5,000 KRW."
+     "start": "09:30",
+     "title": "Tangerine picking at Gyulhyanggi (about 1 hour)",
+     "notes": "Listed hours: 09:00-17:30 Saturday to Thursday, but Friday only 09:00-11:30 (odd: not a problem on a Monday). About 5,000-7,000 KRW per person with 1 kg of tangerines; tea, biscuits and jam tasting afterwards. One review was told the picking season was over, while Trazy lists tangerine picking to about 20 Jan: CALL FIRST to confirm picking is on for 28 Dec. OPTIONAL SNOW ADD-ON: the 1100 Altitude Wetland is on the same named road (1100 road); only if the forecast and road status on 26-27 Dec are good, and the route is not checked."
     },
     {
      "type": "transport",
-     "start": "11:30",
-     "title": "Drive back to Jeju City and park at the hotel (free parking)"
+     "start": "10:45",
+     "title": "Drive to Halla Arboretum",
+     "notes": "Drive time not checked: check it in Naver Map and adjust the start."
+    },
+    {
+     "type": "activity",
+     "start": "11:00",
+     "title": "Halla Arboretum: flowers and easy forest paths",
+     "notes": "About 1,100 plant species, 790 native to Jeju. WHAT IS IN FLOWER IN LATE DECEMBER IS NOT CONFIRMED (searches returned nothing for the arboretum; camellias bloom at Camellia Hill in Seogwipo instead). One listing gives hours 09:00-23:00 (unverified). Check the official site or call before going."
     },
     {
      "type": "dining",
      "start": "12:30",
-     "title": "Lunch at Susuram (tonkatsu, donburi, karaage), near Jeju City Hall",
-     "notes": "Cooked Japanese food. Not verified: confirm hours.",
+     "title": "Lunch (KATSU and RICE BOWL): Susuram, near Jeju City Hall",
+     "notes": "Tonkatsu, donburi and karaage: cooked Japanese food, easy for Cobae. Hours not verified: confirm. ALTERNATIVES: Katsu Ku Jeju Main Branch (Tokyo-style Jeju black pork tonkatsu, Nohyeong-dong, about 15,000 KRW), or Donsadon (udon and tonkatsu in a renovated Jeju house, Nohyeong-dong). No donburi shop was found in Nohyeong, so Susuram is the rice-bowl pick.",
      "link": "https://autoreserve.com/en/restaurants/9kCw2YTnwFv3w9BEmZE2"
     },
     {
@@ -156,93 +154,113 @@
      "title": "Nap at hotel (at least 2 hours, until about 16:00)"
     },
     {
-     "type": "dining",
+     "type": "shopping",
      "start": "16:15",
-     "title": "Bakery cafe break: A La Papa, Yeondong (black milk tea spread, brioche)",
-     "notes": "Listed 5 minutes by car from Halla Arboretum. Hours not verified. Backup: Cafe Del Moondo (opens 08:00, soft-mat seating upstairs) or Cafe Road near the airport (tent playroom, baby chair)."
+     "title": "Lotte Mart Jeju or E-Mart Sinjeju: restock and shop",
+     "notes": "Both are near the hotel per your notes (Lotte Mart Jeju listed at 1 Yeonbuk-ro, 10:00-23:00; distance not checked). Not a Sunday, so the 2nd/4th-Sunday mart closure should not apply (not confirmed)."
+    },
+    {
+     "type": "activity",
+     "start": "17:15",
+     "title": "Nohyeong Supermarket: the media-art light exhibition (about 1 hour)",
+     "notes": "Open 09:00-19:00 with last entry 18:00 per most sources (one source lists an evening show to 20:10). Children under 36 months free (bring passports for proof of age). Strollers are restricted: carry Cobae or use a carrier. 89 Nohyeong-ro, +82-64-713-1888. Buy tickets on Trazy or KKday, or on the day.",
+     "bookings": [
+      "Nohyeong Supermarket"
+     ]
     },
     {
      "type": "dining",
-     "start": "17:45",
-     "title": "Dinner at Nomore Blues (pizza and pasta), near Jeju City Hall",
-     "notes": "11:30-21:30, break 15:00-17:00. Listed as family-friendly. 15 Namgwang-ro.",
+     "start": "18:30",
+     "title": "Dinner (PIZZA): Nomore Blues (pizza and pasta), near Jeju City Hall",
+     "notes": "11:30-21:30, break 15:00-17:00. Listed as family-friendly. 15 Namgwang-ro. ALTERNATIVES: Papero (wood-fired pizza), Jaemo Lee Pizza Jeju (Ara-dong, cheese-crust pizza, family-friendly).",
      "link": "https://www.catchtable.net/discovery/top-10-italian-restaurants-in-jeju-city.html"
+    },
+    {
+     "type": "rest",
+     "start": "19:45",
+     "title": "Back to hotel; early night"
     }
    ]
   },
   {
    "date": "2026-12-29",
-   "title": "Jeju City day by car: Halla Arboretum, Sumokwon, Dongmun Market",
+   "title": "East coast bakery run: Hamdeok, Gujwa, Seongsan",
    "stops": [
     {
      "type": "dining",
-     "start": "08:00",
-     "title": "Breakfast at hotel"
+     "start": "07:30",
+     "title": "Quick breakfast at hotel; pack snacks and water for the car",
+     "notes": "Long driving day: pack a cooked snack, drinks and a charged phone for Cobae."
     },
     {
      "type": "transport",
-     "start": "09:00",
-     "title": "Drive to Halla Arboretum (about 2.7 km)",
-     "notes": "Free parking at the arboretum; allow a few minutes at busy times."
-    },
-    {
-     "type": "activity",
-     "start": "09:15",
-     "title": "Halla Arboretum: easy forest paths, free",
-     "notes": "Winter hours 09:00-17:00, open every day except Seollal and Chuseok. Free admission, parking, nursing room and diaper-changing table. Allow 1-1.5 hours with a toddler.",
-     "link": "https://ontrip.kr/en/travel-guides/details/264123"
-    },
-    {
-     "type": "activity",
-     "start": "10:45",
-     "title": "Sumokwon Theme Park (Yeon-dong): Ice Museum, trick art, 5D theatre",
-     "notes": "The Ice Museum is kept near -5 C all year, so it is a second chance at ice and an ice slide if the 1100 road had no snow. Bring warm clothes. Hours: 09:00-19:00 daily with last entry 18:00 (several sources, checked 12 Dec 2026; phone +82-64-742-3700). No stroller rental. Some rides may have age limits: check for Cobae. Ticket price not found: compare Trazy and the gate price. Entry can be bought on the day.",
-     "link": "https://www.trazy.com/experience/detail/jeju-sumokwon-theme-park-entrance-ticket",
-     "bookings": [
-      "Sumokwon Theme Park"
-     ]
+     "start": "08:00",
+     "title": "Drive east to Hamdeok, Jocheon-eup (Audrant Bakery)",
+     "notes": "Drive time not checked: check it in Naver Map and adjust the start. This is the longest driving day: use Naver Map for all three legs before locking."
     },
     {
      "type": "dining",
-     "start": "12:30",
-     "title": "Lunch at Dongmun Fish Market: sashimi for the adults; hotteok at Gate 1 or pasta at Casadidonmun for Cobae",
-     "notes": "Pick a fish at the market and eat at a restaurant inside. Cobae eats only cooked food: ask for grilled fish, abalone porridge or hotteok. Casadidonmun is a pasta shop in the market's youth mall (hours not verified). The night market near Gate 8 starts after 19:00, probably too late for him. About 6 minutes by car from the hotel.",
-     "link": "https://www.visitjeju.net/u/71w"
+     "start": "09:00",
+     "title": "Cafe 1: Audrant Bakery, Hamdeok (breakfast pastries)",
+     "notes": "Address listings differ (Hamdeok-ro 20, or Johamhaean-ro 552-3, Jocheon-eup): confirm in Naver Map. Hours differ by source (09:00-21:00 on Trip.com, 07:00-22:00 on others). Popular items sell out: go early."
+    },
+    {
+     "type": "transport",
+     "start": "10:15",
+     "title": "Drive to Gujwa-eup (London Bagel Museum)",
+     "notes": "Drive time not checked: check it in Naver Map and adjust the start."
+    },
+    {
+     "type": "dining",
+     "start": "10:45",
+     "title": "Cafe 2: London Bagel Museum Jeju (bagels)",
+     "notes": "85 Dongbok-ro, Gujwa-eup, Jeju-si. Hours 08:00-18:00 daily on most sources (one says 10:00-18:00). Expect a queue or waitlist; arrive early. Take bagels for the car."
+    },
+    {
+     "type": "transport",
+     "start": "12:15",
+     "title": "Drive to Seongsan-eup (Seogwipean Bakery), the east end of the island",
+     "notes": "Drive time not checked: check it in Naver Map and adjust the start. The farthest stop: skip it if you are late."
+    },
+    {
+     "type": "dining",
+     "start": "12:45",
+     "title": "Cafe 3 and lunch: Seogwipean Bakery, near Seongsan Ilchulbong and Aqua Planet",
+     "notes": "17 Sinyang-ro 122beon-gil, Seongsan-eup, Seogwipo-si. Open 08:00-19:00 daily, last order 18:15. No reservations; one blog says 11:00-12:00 has the widest bread selection. Ocean-view, several floors. This is lunch (bread, savoury bakes)."
     },
     {
      "type": "transport",
      "start": "14:00",
-     "title": "Drive back to hotel"
+     "title": "Drive back to Jeju City: Cobae naps in the car seat (about 2 hours)",
+     "notes": "Nap in the car. Drive time not checked: if it is short, park somewhere calm and let him sleep."
     },
     {
      "type": "rest",
-     "start": "14:15",
-     "title": "Nap at hotel (at least 2 hours, until about 16:30)"
+     "start": "16:00",
+     "title": "Back at hotel; rest"
     },
     {
-     "type": "activity",
+     "type": "shopping",
      "start": "16:45",
-     "title": "Yongduam (Dragon Head Rock) sea walk, about 30 minutes",
-     "notes": "Free, open at all times, about a 10-minute drive from the airport area. Iho Tewoo Beach (horse lighthouses) is nearby for a short stroll. Skip if windy or he is grumpy after waking.",
-     "link": "https://guide-in-my-hand.expo.app/en/poi/yongduam.html"
+     "title": "OPTIONAL: Jeju Jungang Underground Shopping Center and Nuwemaru Street stroll",
+     "notes": "Jungang Underground (60 Jungang-ro, Jeju City): about 10:00-22:00 (sources differ: 21:30 or 22:00); shops set their own hours. Nuwemaru Street: no source found, so its location, hours and distance from Jungang Underground are NOT CHECKED. Parking in the old town not checked. Skip if Cobae is tired."
     },
     {
      "type": "dining",
-     "start": "17:45",
-     "title": "Dinner at Cedars Sushi, Yeondong (sushi set course with udon, steamed egg, tempura)",
-     "notes": "Cobae eats the cooked parts (udon, egg, tempura). Not verified: confirm hours. Backup: Jaemo Lee Pizza Jeju (Ara-dong, family-friendly, cheese-crust pizza).",
-     "link": "https://wanderlog.com/place/details/12505377/cedars-sushi-jeju-yeondong-branch"
+     "start": "18:00",
+     "title": "Dinner (BLACK PORK): 88 Pork, Yeon-dong",
+     "notes": "Hours disagree by source (16:00 or 16:30 opening, open late); phone 064-711-9947 per Trip.com. Cooked pork is fine for Cobae. Address not confirmed: Yeon-dong. ALTERNATIVES (listings only, menu not confirmed): Jaeju Guttegip Nohyeon Store (Nohyeong), Jungjong Heukdwaeji."
     },
     {
      "type": "rest",
-     "start": "19:00",
+     "start": "19:30",
      "title": "Back to hotel; pack"
     }
    ]
   },
   {
    "date": "2026-12-30",
-   "title": "Nohyeong morning, cafe, return the car, then the airport",
+   "title": "Dongmun Market and Abebe Bakery, check out, return the car, airport",
    "stops": [
     {
      "type": "dining",
@@ -251,19 +269,22 @@
     },
     {
      "type": "transport",
-     "start": "08:45",
-     "title": "Drive to Nohyeong Supermarket (89 Nohyeong-ro)",
-     "notes": "Check the parking options (building car park) before leaving."
+     "start": "08:15",
+     "title": "Drive to Dongmun Market (parking limited)",
+     "notes": "Drive time not checked: check it in Naver Map and adjust the start."
     },
     {
      "type": "activity",
-     "start": "09:00",
-     "title": "Nohyeong Supermarket: immersive indoor media-art exhibition",
-     "notes": "It is an art exhibition, not a grocery store. Open 09:00-19:00, last entry 18:00, no re-entry, parking available. Children under 36 months enter free (bring proof of age); strollers have restrictions. A cafe (Nohyeong Dabang) and gift shop are inside. Checked 12 Dec 2026: most sources say 09:00-19:00, last entry 18:00 (one lists 09:00-20:10 with an evening show, and Monday closed; 30 Dec is a Wednesday). Children under 36 months are free with proof of age (bring passports). Stroller use is restricted, so carry Cobae or use a carrier. Phone +82-64-713-1888.",
-     "link": "https://www.trvlogue.com/en/nohyeong-supermarket-jeju-indoor",
-     "bookings": [
-      "Nohyeong Supermarket"
-     ]
+     "start": "08:30",
+     "title": "Dongmun Fish Market: look around and graze",
+     "notes": "Most sources: 08:00-21:00 daily (one says 05:00-20:00; stalls differ). Sashimi for the adults; Cobae eats only cooked food: grilled fish, abalone porridge, or hotteok at Gate 1. Dongmun Samwon Hoetjip is a listed raw-fish restaurant (09:30-22:00). Pick fish at the market and eat at a restaurant inside.",
+     "link": "https://www.visitjeju.net/u/71w"
+    },
+    {
+     "type": "dining",
+     "start": "10:00",
+     "title": "Cafe 4: Abebe Bakery Jeju, next to Dongmun Market",
+     "notes": "A blog places it at Dongmun Market gate 12; hours 10:00-21:00 on one blog. No street address found: confirm in Naver Map (아베베 베이커리)."
     },
     {
      "type": "accommodation",
@@ -276,21 +297,21 @@
     {
      "type": "dining",
      "start": "11:30",
-     "title": "Lunch at Uratchacha sushibu (conveyor-belt sushi), Halladaehak-ro",
-     "notes": "11:30-21:30, closed 15:00-17:00. Listed as family-friendly. Cobae takes cooked items (egg, udon, tempura). Backup: Mikadosushi, City Hall.",
+     "title": "Lunch (SUSHI): Uratchacha sushibu (conveyor-belt sushi), Halladaehak-ro",
+     "notes": "11:30-21:30, closed 15:00-17:00. Listed as family-friendly. Cobae takes cooked items (egg, udon, tempura). ALTERNATIVES: Mikadosushi near City Hall, or Cedars Sushi, Yeondong (set course with udon, steamed egg, tempura; hours not verified).",
      "link": "https://www.catchtable.net/discovery/koreas-10-best-japanese-restaurants-in-jeju-city.html"
     },
     {
      "type": "shopping",
      "start": "12:30",
-     "title": "Souvenirs and snacks at E-Mart Sinjeju (Hallabong and tangerine sweets)",
+     "title": "Souvenirs and snacks at E-Mart Sinjeju or Lotte Mart Jeju (Hallabong and tangerine sweets)",
      "notes": "Dongmun Market also sells tangerines and sweets. Keep this day light: snow and wind cancelled 163 of 461 Jeju flights on 8 Feb 2026."
     },
     {
      "type": "rest",
      "start": "13:30",
      "title": "Nap (about 2 hours, until about 15:30): ask the hotel for late check-out or a day room",
-     "notes": "Check-out is by 11:00, so ask early for late check-out (to about 16:00, may cost extra) or a day-use room. Fallback: with the rental car you can nap in the car (child seat reclined, parked near Yongduam or the airport) but you must return it by 16:30. Cafe Road near the airport (tent playroom, baby chair) is a floor-seating backup. The airport international terminal has an airside nursing room on the 3rd floor, but that is a last resort."
+     "notes": "Check-out is by 11:00, so ask early for late check-out (to about 16:00, may cost extra) or a day-use room. Fallback: with the rental car you can nap in the car (child seat reclined, parked somewhere calm near the airport) but you must return it by 16:30. Cafe Road near the airport (tent playroom, baby chair) is a floor-seating backup. The airport international terminal has an airside nursing room on the 3rd floor, but that is a last resort."
     },
     {
      "type": "dining",
@@ -368,15 +389,9 @@
   },
   {
    "category": "attraction",
-   "title": "Sumokwon Theme Park tickets (29 Dec)",
+   "title": "Nohyeong Supermarket tickets (28 Dec)",
    "booked": false,
-   "notes": "Optional pre-booking on a reseller such as Trazy; check what Cobae can do and the price for his age."
-  },
-  {
-   "category": "attraction",
-   "title": "Nohyeong Supermarket tickets (30 Dec)",
-   "booked": false,
-   "notes": "Children under 36 months are free (proof of age); adult ticket about US$11 on one listing. Same-day entry is possible."
+   "notes": "Children under 36 months are free (proof of age); adult ticket about 15,000 KRW on one listing. Same-day entry is possible. Strollers are restricted."
   }
  ],
  "checklist": [
@@ -431,17 +446,17 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Confirm hours and that these are open 27-30 Dec: Papero, Susuram, Cedars Sushi, Casadidonmun, A La Papa, Flat 4 Coffee Roasters, E-Mart Sinjeju",
+   "text": "Confirm hours and that these are open 27-30 Dec: Papero, Yunok, Susuram, Nomore Blues, Uratchacha, 88 Pork, and the four bakeries (Audrant, London Bagel Museum, Seogwipean, Abebe)",
    "due": "2026-12-20"
   },
   {
    "group": "Check closer to the day",
-   "text": "Sumokwon and Nohyeong hours checked on 12 Dec (09:00-19:00, last entry 18:00): re-check 2 days before and confirm prices on Trazy or at the gate",
+   "text": "Nohyeong Supermarket hours checked on 12 Dec (09:00-19:00, last entry 18:00): re-check 2 days before and confirm prices on Trazy or at the door",
    "due": "2026-12-24"
   },
   {
    "group": "Check closer to the day",
-   "text": "Check snow forecast and 1100 road status; keep Day 2 or swap with Day 3 / Hello Kitty Island",
+   "text": "Optional: check the snow forecast and 1100 road status for the Day 2 snow add-on to Gyulhyanggi",
    "due": "2026-12-26"
   },
   {
@@ -451,7 +466,7 @@
   },
   {
    "group": "Pack and prepare",
-   "text": "Warm hat, gloves and windproof layer for Cobae; adults too (Sumokwon Ice Museum is about -5 C)"
+   "text": "Warm hat, gloves and windproof layer for Cobae; adults too (Jeju mountain roads are colder than the city)"
   },
   {
    "group": "Pack and prepare",
@@ -468,6 +483,31 @@
   {
    "group": "Pack and prepare",
    "text": "Cooked snacks for Cobae for the sashimi and sushi stops"
+  },
+  {
+   "group": "Check closer to the day",
+   "text": "Check drive times in Naver Map for the new plan: hotel to Gyulhyanggi, hotel to Halla Arboretum, hotel to Audrant (Hamdeok) to London Bagel Museum (Gujwa) to Seogwipean Bakery (Seongsan) back to hotel, and hotel to Dongmun Market. Send the times and I will fix the start times",
+   "due": "2026-12-16"
+  },
+  {
+   "group": "Check closer to the day",
+   "text": "Call Gyulhyanggi to confirm tangerine picking is available on 28 Dec (one review was told the season was over)",
+   "due": "2026-12-24"
+  },
+  {
+   "group": "Check closer to the day",
+   "text": "Check what is in flower at Halla Arboretum in late December (not confirmed); if nothing, consider Camellia Hill in Seogwipo",
+   "due": "2026-12-20"
+  },
+  {
+   "group": "Check closer to the day",
+   "text": "Confirm E-Mart Sinjeju and Lotte Mart Jeju are open on Sun 27 Dec (4th Sunday: large marts often close the 2nd and 4th Sunday)",
+   "due": "2026-12-20"
+  },
+  {
+   "group": "Check closer to the day",
+   "text": "Find Nuwemaru Street and the Jungang Underground Shopping Center in Naver Map and decide whether the optional Day 3 evening stroll is worth it",
+   "due": "2026-12-20"
   }
  ]
 }
