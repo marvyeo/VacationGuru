@@ -192,105 +192,6 @@
   },
   {
    "date": "2027-05-07",
-   "title": "Perth — Rottnest Island",
-   "stops": [
-    {
-     "type": "dining",
-     "start": "07:15",
-     "title": "Breakfast at Adina (self-catered)"
-    },
-    {
-     "type": "transport",
-     "start": "07:45",
-     "title": "Drive to Victoria Quay parking, Fremantle"
-    },
-    {
-     "type": "transport",
-     "start": "08:05",
-     "title": "Park; walk to C Shed"
-    },
-    {
-     "type": "transport",
-     "start": "09:30",
-     "title": "Ferry departs Fremantle (B Shed) to Rottnest Island",
-     "bookings": [
-      "Rottnest ferry"
-     ]
-    },
-    {
-     "type": "activity",
-     "start": "10:00",
-     "title": "Arrive Rottnest Island; buy Island Explorer bus pass; quokka spotting",
-     "bookings": [
-      "Rottnest bus"
-     ]
-    },
-    {
-     "type": "transport",
-     "start": "10:20",
-     "title": "Island Explorer bus to Wadjemup Lighthouse",
-     "bookings": [
-      "Rottnest bus"
-     ]
-    },
-    {
-     "type": "activity",
-     "start": "10:37",
-     "title": "Wadjemup Lighthouse"
-    },
-    {
-     "type": "transport",
-     "start": "11:17",
-     "title": "Island Explorer bus to West End",
-     "bookings": [
-      "Rottnest bus"
-     ]
-    },
-    {
-     "type": "activity",
-     "start": "11:35",
-     "title": "West End (Cathedral Rocks, fur seals)"
-    },
-    {
-     "type": "transport",
-     "start": "12:15",
-     "title": "Island Explorer bus to Main Bus Stop",
-     "bookings": [
-      "Rottnest bus"
-     ]
-    },
-    {
-     "type": "dining",
-     "start": "12:40",
-     "title": "Lunch + bakery treat at Thomson Bay Settlement"
-    },
-    {
-     "type": "transport",
-     "start": "13:50",
-     "title": "Walk to C Shed"
-    },
-    {
-     "type": "transport",
-     "start": "14:15",
-     "title": "Return ferry to Fremantle (B Shed)",
-     "bookings": [
-      "Rottnest ferry"
-     ]
-    },
-    {
-     "type": "transport",
-     "start": "14:45",
-     "title": "Drive back to Adina Hotel"
-    },
-    {
-     "type": "dining",
-     "start": "18:00",
-     "title": "Dinner at Light Years, Mitchell's Buildings"
-    }
-   ]
-  },
-  {
-   "date": "2027-05-08",
    "title": "Perth → Margaret River",
    "stops": [
     {
@@ -364,7 +265,8 @@
      "title": "Check in",
      "bookings": [
       "Margaret River Resort"
-     ]
+     ],
+     "notes": "Stay is now Fri 7 to Sun 9 May (2 nights). Amend the booking."
     },
     {
      "type": "rest",
@@ -389,60 +291,63 @@
    ]
   },
   {
-   "date": "2027-05-09",
-   "title": "Margaret River",
+   "date": "2027-05-08",
+   "title": "Margaret River: farmers market, Jewel Cave, Glenarty Road, Boranup Forest",
    "stops": [
     {
      "type": "transport",
-     "start": "07:45",
-     "title": "Walk to Drift Cafe"
+     "start": "07:15",
+     "title": "Drive to the farmers market",
+     "notes": "Travel time from the resort not checked: look it up in Naver Map, Google Maps or Apple Maps before fixing the 07:15 start."
     },
     {
-     "type": "dining",
-     "start": "07:50",
-     "title": "Breakfast at Drift Cafe"
+     "type": "shopping",
+     "start": "07:30",
+     "title": "Margaret River Farmers Market (Saturdays only, 07:30-11:30): breakfast from the stalls",
+     "notes": "Margaret River Education Campus, Lot 272 Bussell Highway. Arrive early. No dogs. Hours from the official Margaret River tourism site; confirm closer to the day."
     },
     {
      "type": "transport",
-     "start": "08:30",
+     "start": "09:30",
      "title": "Drive to Jewel Cave, Augusta"
     },
     {
      "type": "activity",
-     "start": "09:30",
+     "start": "10:30",
      "title": "Jewel Cave guided tour",
      "bookings": [
       "Jewel Cave"
-     ]
+     ],
+     "notes": "Moved to Sat 8 May after the market. Check the booked tour time; Jewel Cave to Margaret River travel time not checked."
     },
     {
      "type": "transport",
-     "start": "10:30",
+     "start": "11:30",
      "title": "Drive to Glenarty Road, Karridale"
     },
     {
      "type": "activity",
-     "start": "10:45",
+     "start": "11:45",
      "title": "Glenarty Road — wine tasting, farm/garden walk, lunch (kids' feast)"
     },
     {
      "type": "transport",
-     "start": "13:30",
+     "start": "14:30",
      "title": "Drive to Boranup Forest"
     },
     {
      "type": "activity",
-     "start": "13:50",
+     "start": "14:50",
      "title": "Boranup Forest — karri trees, kangaroo spotting, Boranup Gallery"
     },
     {
      "type": "transport",
-     "start": "14:20",
+     "start": "15:20",
      "title": "Drive to Margaret River Resort"
     },
     {
      "type": "rest",
-     "start": "14:45",
+     "start": "15:45",
      "title": "Rest / resort pool & playground, or main street stroll"
     },
     {
@@ -463,13 +368,18 @@
    ]
   },
   {
-   "date": "2027-05-10",
+   "date": "2027-05-09",
    "title": "Margaret River → Fremantle → Perth",
    "stops": [
     {
-     "type": "shopping",
-     "start": "07:30",
-     "title": "Margaret River Farmers Market"
+     "type": "transport",
+     "start": "07:45",
+     "title": "Walk to Drift Cafe"
+    },
+    {
+     "type": "dining",
+     "start": "07:50",
+     "title": "Breakfast at Drift Cafe"
     },
     {
      "type": "accommodation",
@@ -507,7 +417,8 @@
     {
      "type": "shopping",
      "start": "14:00",
-     "title": "Fremantle Markets"
+     "title": "Fremantle Markets",
+     "notes": "Fremantle Markets open Friday to Sunday only (not Monday), which is why this stop moved to Sunday. Hours vary by source: confirm on fremantlemarkets.com.au."
     },
     {
      "type": "transport",
@@ -525,7 +436,8 @@
     {
      "type": "shopping",
      "start": "16:00",
-     "title": "Shopping (Kmart/Myer/David Jones, Hay St Mall)"
+     "title": "Shopping (Kmart/Myer/David Jones, Hay St Mall)",
+     "notes": "Sunday trading hours for city stores not checked: confirm before relying on this stop."
     },
     {
      "type": "transport",
@@ -540,7 +452,108 @@
     {
      "type": "dining",
      "start": "18:40",
-     "title": "Dinner at BamBamBoo"
+     "title": "Dinner at BamBamBoo",
+     "notes": "Sunday 9 May is Mother's Day in Australia, so book ahead."
+    }
+   ]
+  },
+  {
+   "date": "2027-05-10",
+   "title": "Perth — Rottnest Island",
+   "stops": [
+    {
+     "type": "dining",
+     "start": "07:15",
+     "title": "Breakfast at Adina (self-catered)"
+    },
+    {
+     "type": "transport",
+     "start": "07:45",
+     "title": "Drive to Victoria Quay parking, Fremantle"
+    },
+    {
+     "type": "transport",
+     "start": "08:05",
+     "title": "Park; walk to C Shed"
+    },
+    {
+     "type": "transport",
+     "start": "09:30",
+     "title": "Ferry departs Fremantle (B Shed) to Rottnest Island",
+     "bookings": [
+      "Rottnest ferry"
+     ],
+     "notes": "Moved from Fri 7 May to Mon 10 May: rebook the ferry for the new date."
+    },
+    {
+     "type": "activity",
+     "start": "10:00",
+     "title": "Arrive Rottnest Island; buy Island Explorer bus pass; quokka spotting",
+     "bookings": [
+      "Rottnest bus"
+     ]
+    },
+    {
+     "type": "transport",
+     "start": "10:20",
+     "title": "Island Explorer bus to Wadjemup Lighthouse",
+     "bookings": [
+      "Rottnest bus"
+     ]
+    },
+    {
+     "type": "activity",
+     "start": "10:37",
+     "title": "Wadjemup Lighthouse"
+    },
+    {
+     "type": "transport",
+     "start": "11:17",
+     "title": "Island Explorer bus to West End",
+     "bookings": [
+      "Rottnest bus"
+     ]
+    },
+    {
+     "type": "activity",
+     "start": "11:35",
+     "title": "West End (Cathedral Rocks, fur seals)"
+    },
+    {
+     "type": "transport",
+     "start": "12:15",
+     "title": "Island Explorer bus to Main Bus Stop",
+     "bookings": [
+      "Rottnest bus"
+     ]
+    },
+    {
+     "type": "dining",
+     "start": "12:40",
+     "title": "Lunch + bakery treat at Thomson Bay Settlement"
+    },
+    {
+     "type": "transport",
+     "start": "13:50",
+     "title": "Walk to C Shed"
+    },
+    {
+     "type": "transport",
+     "start": "14:15",
+     "title": "Return ferry to Fremantle (B Shed)",
+     "bookings": [
+      "Rottnest ferry"
+     ]
+    },
+    {
+     "type": "transport",
+     "start": "14:45",
+     "title": "Drive back to Adina Hotel"
+    },
+    {
+     "type": "dining",
+     "start": "18:00",
+     "title": "Dinner at Light Years, Mitchell's Buildings"
     }
    ]
   },
