@@ -114,8 +114,8 @@
     {
      "type": "dining",
      "start": "08:00",
-     "title": "Breakfast at hotel (or Starbucks in the lobby)",
-     "notes": "One listing shows hotel breakfast at about US$13.88 per person."
+     "title": "Breakfast: Mother Bakery (location to confirm); fallback hotel breakfast",
+     "notes": "Mother Bakery: no listing found in a web search on 13 Dec, so its address, opening hours and drive time from the hotel are NOT CHECKED. Marvin to confirm in Naver Map. It must fit before the 08:50 departure to Gyulhyanggi (09:00 picking), so check it opens early enough. Fallback: hotel breakfast (about US$13.88 per person on one listing) or Starbucks in the lobby."
     },
     {
      "type": "transport",
@@ -528,6 +528,11 @@
   {
    "group": "Check closer to the day",
    "text": "Angelcar shuttle: the Day 4 office-to-airport timetable is known (16:40, 17:00). Still confirm on the page: the airport boarding spot and the shuttle timetable from the airport to the office on 27 Dec, and where the return shuttle boards at the office",
+   "due": "2026-12-16"
+  },
+  {
+   "group": "Check closer to the day",
+   "text": "Find Mother Bakery in Naver Map (address, opening time, drive from the hotel) for the Day 2 breakfast; it must open before about 08:00",
    "due": "2026-12-16"
   }
  ]
