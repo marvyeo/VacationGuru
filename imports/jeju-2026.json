@@ -280,8 +280,8 @@
     {
      "type": "dining",
      "start": "07:50",
-     "title": "Breakfast: pick up McDonald's near the hotel and eat on the way",
-     "notes": "McDonald's Korea listing found: 7 Noyeon-ro, Jeju (+82 64-901-7200), probably the Nohyeong branch but not confirmed as the one you mean. Opening hours NOT CHECKED: confirm in Naver Map or the McDonald's app that it serves breakfast by 07:50. Walk or drive distance from the hotel not checked. Eat in the car on the way to Dongmun Market."
+     "title": "Breakfast: McDonald's, 903-5 Nohyeong-dong (walk from the hotel); eat on the way",
+     "notes": "Address and walkability from Marvin (13 Dec). Walking time and opening hours NOT CHECKED: confirm in Naver Map or the McDonald's app that it serves breakfast by 07:50. A different listing showed a McDonald's at 7 Noyeon-ro: ignore it. Walk there, return to the car, and eat on the way to Dongmun Market."
     },
     {
      "type": "transport",
@@ -515,7 +515,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Remaining unchecked: hotel to the Angelcar office on Day 4 (reverse of the 5 minute office-to-hotel leg), the nearest petrol station to the hotel, and McDonald's hours near the hotel. Send me the times and I will fix the start times",
+   "text": "Remaining unchecked: hotel to the Angelcar office on Day 4 (reverse of the 5 minute office-to-hotel leg), the nearest petrol station to the hotel, and McDonald's (903-5 Nohyeong-dong) opening time and walking time. Send me the times and I will fix the start times",
    "due": "2026-12-16"
   },
   {
