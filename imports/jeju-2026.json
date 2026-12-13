@@ -370,7 +370,7 @@
      "type": "rest",
      "start": "12:40",
      "title": "Back at the hotel: final freshen-up",
-     "notes": "Needs the late check-out. Cobae's nap is NOT PLACED today: options are a car nap during the drive and the cafe stop, or sleeping in the room at 12:40 (then shift the freshen-up). To be decided with Marvin.",
+     "notes": "Needs the late check-out. Cobae's nap is skipped today by choice (an awkward day): he can doze in the car or stroller.",
      "bookings": [
       "Best Western Jeju Hotel"
      ]
@@ -399,8 +399,8 @@
     {
      "type": "dining",
      "start": "14:50",
-     "title": "Cafe to chill: Bub Bakery (bubbakery.co.kr), location to confirm",
-     "notes": "Website given by Marvin: https://bubbakery.co.kr/. It could not be opened from the planning session (network blocked) and no web listing was found, so its Jeju branch address, hours and the drive from Chilseong-ro are NOT CHECKED. Marvin to paste the address and hours. Allow about 50 minutes, then leave for the car return by 15:50; check the drive from the cafe to the Angelcar office."
+     "title": "Cafe to chill: Bub Bakery (open 08:00-21:00)",
+     "notes": "Hours from Marvin (13 Dec): 08:00-21:00. Naver Map link from Marvin: https://naver.me/FRosQtNu (could not be opened from the planning session). Street address and the drive from Chilseong-ro and to the Angelcar office are NOT CHECKED. Allow about 50 minutes, then leave for the car return by 15:50."
     },
     {
      "type": "transport",
@@ -500,7 +500,7 @@
   },
   {
    "group": "Bookings",
-   "text": "Ask the hotel for late check-out until 13:00 on 30 Dec (Marvin is assuming it): if refused, bags to the front desk at 11:00 and no freshen-up. Decide where Cobae naps on 30 Dec",
+   "text": "Ask the hotel for late check-out until 13:00 on 30 Dec (Marvin is assuming it): if refused, bags to the front desk at 11:00 and no freshen-up. Cobae's nap is skipped on 30 Dec by choice",
    "due": "2026-12-15"
   },
   {
@@ -635,7 +635,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Day 4: check Bub Bakery (bubbakery.co.kr) in Naver Map: Jeju branch address, hours on 30 Dec, the drive from Chilseong-ro, and from the cafe to the Angelcar office (the Chilseong-ro drive from the hotel is 15 minutes, checked)",
+   "text": "Day 4: check the drive from Chilseong-ro to Bub Bakery and from the cafe to the Angelcar office (Bub Bakery is open 08:00-21:00, from Marvin)",
    "due": "2026-12-20"
   }
  ]
