@@ -186,3 +186,4 @@ Don't deploy VacationGuru for Perth; the trip is fully settled outside the app. 
 - **ver 7 (2026-12-13, McDonald's address):** Day 4 McDonald's is at 903-5 Nohyeong-dong, walkable from the hotel (Marvin); hours and walk time unchecked.
 - **ver 7 (2026-12-13, Mitaly):** Papero dropped (kids not welcome); Day 1 lunch is now Mitaly, which could not be found online, so its address, hours and menu are unchecked. Papero also removed from the Day 2 pizza alternatives.
 - **ver 7 (2026-12-13, Mitaly name):** Mitaly's Korean name is 미태리 제주노형점 (Marvin). Still no web listing found, so address, hours and menu remain unchecked.
+- **ver 7 (2026-12-13, Mitaly walk):** Mitaly is a 13 min walk from the hotel (Marvin). Hours, menu and kid-friendliness still unchecked.

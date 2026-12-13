@@ -69,8 +69,8 @@
     {
      "type": "dining",
      "start": "12:15",
-     "title": "Lunch (PASTA): Mitaly (미태리 제주노형점), Nohyeong-dong",
-     "notes": "Chosen by Marvin because Papero does not welcome kids. No web listing was found, even under the Korean name 미태리 제주노형점 (searched 13 Dec), so its address, opening hours, menu (assumed Italian: pasta) and distance from the hotel are NOT CHECKED: confirm in Naver Map (search 미태리 노형). If you get the early check-in, lunch is about 12:15; otherwise you can go straight from the hotel. ALTERNATIVES: Roost Place Nohyeong (tonkatsu to pizza, from 9,900 KRW for a medium pizza), or Casadidonmun (pasta shop in the Dongmun Market youth mall, hours not verified).",
+     "title": "Lunch (PASTA): Mitaly (미태리 제주노형점), 13 minute walk from the hotel",
+     "notes": "Chosen by Marvin because Papero does not welcome kids. No web listing was found, even under the Korean name 미태리 제주노형점 (searched 13 Dec), so its address, opening hours, menu (assumed Italian: pasta) are NOT CHECKED (the 13 minute walk from the hotel is from Marvin, 13 Dec): confirm in Naver Map (search 미태리 노형). If you get the early check-in, lunch is about 12:15; otherwise you can go straight from the hotel. ALTERNATIVES: Roost Place Nohyeong (tonkatsu to pizza, from 9,900 KRW for a medium pizza), or Casadidonmun (pasta shop in the Dongmun Market youth mall, hours not verified). Leave the hotel about 12:00 and leave the car at the hotel. After lunch, walk on to E-Mart Sinjeju (listed 0.35 km from the hotel; distance from Mitaly not checked) or return to the hotel.",
      "link": "https://www.catchtable.net/discovery/top-10-italian-restaurants-in-jeju-city.html"
     },
     {
@@ -556,7 +556,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Find Mitaly in Naver Map (미태리 제주노형점): address, hours, kid-friendly, distance from the hotel, and whether it serves pasta",
+   "text": "Check Mitaly (미태리 제주노형점) in Naver Map: opening hours, kid-friendly, and whether it serves pasta (13 minute walk from the hotel, checked)",
    "due": "2026-12-16"
   }
  ]
