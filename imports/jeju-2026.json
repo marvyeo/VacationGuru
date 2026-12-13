@@ -55,50 +55,50 @@
      "type": "accommodation",
      "start": "11:00",
      "title": "Best Western Jeju Hotel: drop bags and ask for early check-in",
-     "notes": "Check-in officially from 15:00. 24-hour front desk and luggage storage. Cheju Halla General Hospital is about a 4-6 minute walk.",
-     "bookings": [
-      "Best Western Jeju Hotel"
-     ]
-    },
-    {
-     "type": "dining",
-     "start": "11:15",
-     "title": "Coffee and pastry: Starbucks in the hotel lobby or Flat 4 Coffee Roasters (about 1 minute walk)",
-     "notes": "Flat 4 hours not verified."
-    },
-    {
-     "type": "dining",
-     "start": "12:15",
-     "title": "Lunch (PASTA): Papero, Nohyeong-dong",
-     "notes": "Hours not verified: confirm. Cooked pasta suits Cobae. ALTERNATIVES: Roost Place Nohyeong (tonkatsu to pizza, from 9,900 KRW for a medium pizza), or Casadidonmun (pasta shop in the Dongmun Market youth mall, hours not verified).",
-     "link": "https://www.catchtable.net/discovery/top-10-italian-restaurants-in-jeju-city.html"
-    },
-    {
-     "type": "shopping",
-     "start": "13:30",
-     "title": "E-Mart Sinjeju or Lotte Mart Jeju: water, snacks, diapers, fruit",
-     "notes": "E-Mart is listed 0.35 km from the hotel (Trip.com). Lotte Mart Jeju is listed at 1 Yeonbuk-ro, Jeju-si, 10:00-23:00 (distance from the hotel not checked). WARNING: 27 Dec is the 4th Sunday of December, and Korean large marts often close on the 2nd and 4th Sunday (Jeju branches can differ; not confirmed). If closed, use a convenience store today and shop on Mon 28 at 16:30."
-    },
-    {
-     "type": "accommodation",
-     "start": "15:00",
-     "title": "Check in; nap",
+     "notes": "Check-in officially from 15:00. 24-hour front desk and luggage storage. Cheju Halla General Hospital is about a 4-6 minute walk. Ask for early check-in: if it is granted, go to the room (next stop); if not, leave the bags with the front desk and go straight to lunch.",
      "bookings": [
       "Best Western Jeju Hotel"
      ]
     },
     {
      "type": "rest",
-     "start": "15:15",
-     "title": "Nap (at least 2 hours, until about 17:15)",
-     "notes": "If the hotel grants early check-in, nap from about 13:30 instead. If not, a stroller or car nap earlier is the fallback."
+     "start": "11:15",
+     "title": "ONLY IF early check-in is granted: freshen up for about 30 minutes",
+     "notes": "Otherwise skip this and go straight to lunch. If you get the room now, the nap can start as soon as you are back from E-Mart."
+    },
+    {
+     "type": "dining",
+     "start": "12:15",
+     "title": "Lunch (PASTA): Papero, Nohyeong-dong",
+     "notes": "Hours not verified: confirm. Cooked pasta suits Cobae. If you have no early check-in, you can leave straight from the hotel (earlier lunch only if Papero is open). ALTERNATIVES: Roost Place Nohyeong (tonkatsu to pizza, from 9,900 KRW for a medium pizza), or Casadidonmun (pasta shop in the Dongmun Market youth mall, hours not verified).",
+     "link": "https://www.catchtable.net/discovery/top-10-italian-restaurants-in-jeju-city.html"
+    },
+    {
+     "type": "shopping",
+     "start": "13:30",
+     "title": "E-Mart Sinjeju: stock up on water, snacks, diapers, fruit (before check-in)",
+     "notes": "Listed 0.35 km from the hotel (Trip.com). Hours not verified. WARNING: 27 Dec is the 4th Sunday of December, and Korean large marts often close on the 2nd and 4th Sunday (Jeju branches can differ; not confirmed). If closed, use a convenience store today, and shop at Lotte Mart Jeju or E-Mart on Mon 28 at 16:30."
+    },
+    {
+     "type": "accommodation",
+     "start": "14:45",
+     "title": "Back at the hotel: check in if you have not already (standard check-in from 15:00)",
+     "notes": "If you already have the room, go straight up for the nap.",
+     "bookings": [
+      "Best Western Jeju Hotel"
+     ]
+    },
+    {
+     "type": "rest",
+     "start": "15:00",
+     "title": "Nap (at least 2 hours, until about 17:00)",
+     "notes": "Start as soon as you are in the room (about 14:45 to 15:00; earlier if you had early check-in). If check-in is not ready, a stroller or car nap is the fallback."
     },
     {
      "type": "dining",
      "start": "17:30",
-     "title": "Early dinner (RAMEN): Yunok Nohyeong",
-     "notes": "11:30-20:00; lines at meal times. Cooked ramen suits Cobae. ALTERNATIVE: Jeju Ramyeon 2nd Branch (seafood ramen, on the West Coast Road near Jeju Airport, not in Nohyeong; hours not checked).",
-     "link": "https://www.catchtable.net/discovery/koreas-10-best-japanese-restaurants-in-jeju-city.html"
+     "title": "Dinner: to be decided (placeholder: ramen at Yunok Nohyeong)",
+     "notes": "Placeholder only; food places to be reviewed together at the end. Yunok: 11:30-20:00, lines at meal times, cooked ramen suits Cobae. ALTERNATIVE: Jeju Ramyeon 2nd Branch (seafood ramen, West Coast Road near Jeju Airport, not Nohyeong; hours not checked)."
     },
     {
      "type": "rest",
