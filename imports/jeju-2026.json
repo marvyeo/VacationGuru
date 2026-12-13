@@ -45,15 +45,15 @@
     {
      "type": "transport",
      "start": "10:30",
-     "title": "Collect the rental car (from 10:30) and drive to the hotel",
-     "notes": "Pickup place: 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea. Bring the International Driving Permit, Singapore licence and passport. Fit and check the child seat before leaving. If the driver is too tired after the 02:30 flight, have coffee first; the rental runs from 10:30 either way. The hotel has free parking.",
+     "title": "Collect the rental car (from 10:30) and drive to the hotel (about 5 minutes)",
+     "notes": "Pickup place: 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea. Bring the International Driving Permit, Singapore licence and passport. Fit and check the child seat before leaving. If the driver is too tired after the 02:30 flight, have coffee first; the rental runs from 10:30 either way. The hotel has free parking. Drive to the hotel is 5 minutes per Marvin (13 Dec).",
      "bookings": [
       "Jeju Angelcar car rental"
      ]
     },
     {
      "type": "accommodation",
-     "start": "11:00",
+     "start": "10:45",
      "title": "Best Western Jeju Hotel: drop bags and ask for early check-in",
      "notes": "Check-in officially from 15:00. 24-hour front desk and luggage storage. Cheju Halla General Hospital is about a 4-6 minute walk. Ask for early check-in: if it is granted, go to the room (next stop); if not, leave the bags with the front desk and go straight to lunch.",
      "bookings": [
@@ -62,7 +62,7 @@
     },
     {
      "type": "rest",
-     "start": "11:15",
+     "start": "11:00",
      "title": "ONLY IF early check-in is granted: freshen up for about 30 minutes",
      "notes": "Otherwise skip this and go straight to lunch. If you get the room now, the nap can start as soon as you are back from E-Mart."
     },
@@ -279,8 +279,9 @@
    "stops": [
     {
      "type": "dining",
-     "start": "07:30",
-     "title": "Breakfast at hotel"
+     "start": "07:50",
+     "title": "Breakfast: pick up McDonald's near the hotel and eat on the way",
+     "notes": "McDonald's Korea listing found: 7 Noyeon-ro, Jeju (+82 64-901-7200), probably the Nohyeong branch but not confirmed as the one you mean. Opening hours NOT CHECKED: confirm in Naver Map or the McDonald's app that it serves breakfast by 07:50. Walk or drive distance from the hotel not checked. Eat in the car on the way to Dongmun Market."
     },
     {
      "type": "transport",
@@ -341,9 +342,9 @@
     },
     {
      "type": "transport",
-     "start": "16:00",
-     "title": "Collect bags and drive to the Jeju Angelcar office to return the car by 16:30",
-     "notes": "Return place: 171-1 Doryeong-ro, Jeju-si, Jeju-do, South Korea. Leave the hotel by about 16:00. Refuel first if the contract needs a full tank, and check the car for damage with the staff. Take all bags and the child seat out.",
+     "start": "15:50",
+     "title": "Collect bags; drive to the Jeju Angelcar office via a petrol station and return the car by 16:30",
+     "notes": "Hotel to office: Marvin checked office to hotel at 5 minutes; the reverse is assumed similar, NOT CHECKED. Refuel first if the contract needs a full tank (policy not confirmed): find a station near the hotel in Naver Map (search 주유소) and allow about 10 minutes. Leaving at 15:50 gives a margin before the 16:30 return. Check the car for damage with the staff, and take all bags and the child seat out.",
      "bookings": [
       "Jeju Angelcar car rental"
      ]
@@ -514,7 +515,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Remaining unchecked drives: Day 1 Jeju Angelcar office to the hotel, and Day 4 hotel to the Angelcar office (planned 16:00 departure for the 16:30 return). Everything else on Days 2 to 4 is checked. Send me the times and I will fix the start times",
+   "text": "Remaining unchecked: hotel to the Angelcar office on Day 4 (reverse of the 5 minute office-to-hotel leg), the nearest petrol station to the hotel, and McDonald's hours near the hotel. Send me the times and I will fix the start times",
    "due": "2026-12-16"
   },
   {
@@ -546,6 +547,11 @@
   {
    "group": "Check closer to the day",
    "text": "Check Mother Bakery (103 Doryeong-ro) opens by 08:00 for the Day 2 breakfast (10 minute walk from the hotel, checked)",
+   "due": "2026-12-16"
+  },
+  {
+   "group": "Check closer to the day",
+   "text": "Ask Jeju Angelcar: fuel policy (return full or pay for fuel), and the nearest petrol station to the office. Also find a petrol station near the hotel in Naver Map (search 주유소)",
    "due": "2026-12-16"
   }
  ]
