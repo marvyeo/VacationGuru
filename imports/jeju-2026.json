@@ -114,8 +114,8 @@
     {
      "type": "dining",
      "start": "08:00",
-     "title": "Breakfast: Mother Bakery, 103 Doryeong-ro, Yeon-dong; fallback hotel breakfast",
-     "notes": "Address from Marvin. Reviews list the shop as 어머니 빵집 (Mother's Bakery) at 103 Doryeong-ro; popular items are the chocolate baguette and cheese castella, and a Dubai chewy cookie that one review says starts selling at about 17:30. Opening hours and the drive from the hotel (27 Doryeong-ro) are NOT CHECKED: confirm in Naver Map that it opens early enough for the 08:50 departure. Fallback: hotel breakfast (about US$13.88 per person on one listing)."
+     "title": "Breakfast: Mother Bakery, 103 Doryeong-ro, Yeon-dong (10 minute walk); fallback hotel breakfast",
+     "notes": "Walk from the hotel takes about 10 minutes each way per Marvin (13 Dec): leave about 07:50, back at the hotel by about 08:40, car leaves at 08:50. Address from Marvin; reviews list the shop as 어머니 빵집 (Mother's Bakery). Popular items: chocolate baguette and cheese castella; a Dubai chewy cookie that one review says starts selling about 17:30. Opening hours NOT CHECKED: confirm it opens by 08:00. Fallback: hotel breakfast (about US$13.88 per person on one listing)."
     },
     {
      "type": "transport",
@@ -147,14 +147,14 @@
     {
      "type": "transport",
      "start": "12:00",
-     "title": "Drive back toward Jeju City, about 40 minutes to the hotel",
+     "title": "Drive back to the hotel, about 40 minutes (park, then walk to lunch)",
      "notes": "40 minutes per Marvin (map check, 12 Dec). Camellia Hill to Susuram is about 50 minutes, so Susuram moves to an alternative for today."
     },
     {
      "type": "dining",
-     "start": "12:45",
+     "start": "12:50",
      "title": "Lunch (KATSU): Katsu Ku Jeju Main Branch, Nohyeong-dong",
-     "notes": "Tokyo-style tonkatsu from Jeju black pork, about 15,000 KRW, in Nohyeong-dong. Distance from the hotel not checked and its hours not verified: confirm. Cooked pork suits Cobae. ALTERNATIVES: Donsadon (udon and tonkatsu in a renovated Jeju house, Nohyeong-dong), or Susuram near Jeju City Hall (tonkatsu, donburi and karaage; about 50 minutes from Camellia Hill, so only if you skip the hotel stop). No donburi shop was found in Nohyeong, so a true rice bowl needs Susuram."
+     "notes": "Tokyo-style tonkatsu from Jeju black pork, about 15,000 KRW, in Nohyeong-dong. About a 10 minute walk from the hotel per Marvin (13 Dec): park at the hotel, walk there and back. Opening hours not verified: confirm. Cooked pork suits Cobae. ALTERNATIVES: Donsadon (udon and tonkatsu in a renovated Jeju house, Nohyeong-dong), or Susuram near Jeju City Hall (tonkatsu, donburi and karaage; about 50 minutes from Camellia Hill, so only if you skip the hotel stop). No donburi shop was found in Nohyeong, so a true rice bowl needs Susuram."
     },
     {
      "type": "rest",
@@ -285,12 +285,12 @@
     {
      "type": "transport",
      "start": "08:15",
-     "title": "Drive to Dongmun Market (parking limited)",
-     "notes": "Drive time not checked: check it in Naver Map and adjust the start."
+     "title": "Drive to Dongmun Market (about 20 minutes)",
+     "notes": "20 minutes per Marvin (13 Dec). Parking at the market is limited."
     },
     {
      "type": "activity",
-     "start": "08:30",
+     "start": "08:35",
      "title": "Dongmun Fish Market: look around and graze",
      "notes": "Most sources: 08:00-21:00 daily (one says 05:00-20:00; stalls differ). Sashimi for the adults; Cobae eats only cooked food: grilled fish, abalone porridge, or hotteok at Gate 1. Dongmun Samwon Hoetjip is a listed raw-fish restaurant (09:30-22:00). Pick fish at the market and eat at a restaurant inside.",
      "link": "https://www.visitjeju.net/u/71w"
@@ -298,8 +298,14 @@
     {
      "type": "dining",
      "start": "10:00",
-     "title": "Cafe 4: Abebe Bakery Jeju, next to Dongmun Market",
+     "title": "Cafe 4: Abebe Bakery Jeju, next to Dongmun Market (about 25 minutes)",
      "notes": "A blog places it at Dongmun Market gate 12; hours 10:00-21:00 on one blog. No street address found: confirm in Naver Map (아베베 베이커리)."
+    },
+    {
+     "type": "transport",
+     "start": "10:25",
+     "title": "Drive back to the hotel (about 20 minutes)",
+     "notes": "20 minutes per Marvin (13 Dec). Be at the hotel by 10:45 to check out by 11:00."
     },
     {
      "type": "accommodation",
@@ -508,7 +514,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Remaining unchecked drives: hotel to Mother Bakery (Day 2), Katsu Ku to the hotel (Day 2), hotel to Dongmun Market and back by 10:45 (Day 4). Days 2 and 3 main legs are done. Send me the times and I will fix the start times",
+   "text": "Remaining unchecked drives: Day 1 Jeju Angelcar office to the hotel, and Day 4 hotel to the Angelcar office (planned 16:00 departure for the 16:30 return). Everything else on Days 2 to 4 is checked. Send me the times and I will fix the start times",
    "due": "2026-12-16"
   },
   {
@@ -539,7 +545,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Check Mother Bakery (103 Doryeong-ro) opening time and walk or drive from the hotel in Naver Map: it must open before about 08:15 for the Day 2 breakfast",
+   "text": "Check Mother Bakery (103 Doryeong-ro) opens by 08:00 for the Day 2 breakfast (10 minute walk from the hotel, checked)",
    "due": "2026-12-16"
   }
  ]
