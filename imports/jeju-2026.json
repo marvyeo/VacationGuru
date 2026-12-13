@@ -187,25 +187,25 @@
      "type": "rest",
      "start": "14:15",
      "title": "Nap at hotel (at least 2 hours, until about 16:15)",
-     "notes": "SECONDARY ITINERARY for whoever is not napping: the next two stops (duty free) while the other adult stays with Cobae."
+     "notes": "SECONDARY ITINERARY for whoever is not napping: the next three stops (a walk to the duty free shops) while the other adult stays with Cobae."
     },
     {
      "type": "shopping",
-     "start": "14:30",
-     "title": "SECONDARY (non-nappers): Lotte Duty Free Jeju, in Lotte City Hotel, 83 Doryeong-ro (about 45 minutes)",
-     "notes": "Same road as your hotel (27 Doryeong-ro); distance and parking NOT CHECKED. About 270 brands over several floors. Only for foreign passport holders or Korean international passengers: bring passports and your departure flight details (30 Dec 19:45). Hours conflict between listings (10:00-19:00 on one, 09:30-17:30 on an old promotion page): confirm before going. Pickup rules for purchases (usually at the airport on departure) were NOT found: ask at the counter. Cobae stays at the hotel napping with the other adult."
+     "start": "14:20",
+     "title": "SECONDARY (non-nappers): walk to Lotte Duty Free Jeju (10-15 minutes), in Lotte City Hotel, 83 Doryeong-ro, and browse (about 40 minutes)",
+     "notes": "10-15 minute walk from the hotel per Marvin (13 Dec): leave about 14:20, arrive about 14:35, browse until about 15:15. No car needed. About 270 brands over several floors. Only for foreign passport holders or Korean international passengers: bring passports and your departure flight details (30 Dec 19:45). Hours conflict between listings (10:00-19:00 on one, 09:30-17:30 on an old promotion page): confirm before going. Collection rules for purchases (usually at the airport on departure) were NOT found: ask at the counter. Cobae stays at the hotel napping with the other adult."
     },
     {
      "type": "shopping",
-     "start": "15:30",
-     "title": "SECONDARY (non-nappers): Shilla Duty Free Jeju, 69 Noyeon-ro (optional second shop, about 30 minutes)",
-     "notes": "Official app page lists 10:00-19:00 all year (an older listing says 10:00-18:00). Drive from Lotte or from the hotel NOT CHECKED. Skip it if time is short: be back at the hotel by about 16:15 to wake Cobae for the 16:30 mart run."
+     "start": "15:15",
+     "title": "SECONDARY (non-nappers): Shilla Duty Free Jeju, 69 Noyeon-ro (optional, about 20 minutes)",
+     "notes": "10-15 minute walk from the hotel per Marvin (13 Dec); the walk from Lotte to Shilla is NOT CHECKED, so allow about 15 minutes (arrive about 15:30). Official app page lists 10:00-19:00 all year (an older listing says 10:00-18:00). Skip it if time is short."
     },
     {
      "type": "transport",
-     "start": "16:10",
-     "title": "SECONDARY (non-nappers): back to the hotel",
-     "notes": "Drive time not checked."
+     "start": "15:50",
+     "title": "SECONDARY (non-nappers): walk back to the hotel (10-15 minutes)",
+     "notes": "Back by about 16:05 to wake Cobae for the 16:30 mart run."
     },
     {
      "type": "shopping",
@@ -608,7 +608,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Check Lotte Duty Free Jeju (83 Doryeong-ro) and Shilla Duty Free Jeju (69 Noyeon-ro): hours on 28 Dec, how purchases are collected (airport pickup on 30 Dec?), what to bring, and the drive from the hotel",
+   "text": "Check Lotte Duty Free Jeju (83 Doryeong-ro) and Shilla Duty Free Jeju (69 Noyeon-ro): hours on 28 Dec, how purchases are collected (airport pickup on 30 Dec?), and what to bring. Both are a 10-15 minute walk from the hotel (checked)",
    "due": "2026-12-20"
   }
  ]
