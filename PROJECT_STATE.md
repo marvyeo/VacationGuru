@@ -187,3 +187,4 @@ Don't deploy VacationGuru for Perth; the trip is fully settled outside the app. 
 - **ver 7 (2026-12-13, Mitaly):** Papero dropped (kids not welcome); Day 1 lunch is now Mitaly, which could not be found online, so its address, hours and menu are unchecked. Papero also removed from the Day 2 pizza alternatives.
 - **ver 7 (2026-12-13, Mitaly name):** Mitaly's Korean name is 미태리 제주노형점 (Marvin). Still no web listing found, so address, hours and menu remain unchecked.
 - **ver 7 (2026-12-13, Mitaly walk):** Mitaly is a 13 min walk from the hotel (Marvin). Hours, menu and kid-friendliness still unchecked.
+- **ver 7 (2026-12-13, Day 4 sushi):** Day 4 lunch swapped from Uratchacha to Chef's Sushi Story (쉐프의 스시 이야기, 36 Singwang-ro, Yeon-dong, 2nd floor, Catch Table). Hours, kid policy and drive time unchecked; Uratchacha kept as an alternative. Pending: Day 1 ramen lunch (조각가 해물라면 in Aewol) needs Marvin's drive time before the Day 1 times can change.
