@@ -337,14 +337,15 @@
     },
     {
      "type": "transport",
-     "start": "16:35",
-     "title": "Jeju Angelcar shuttle from the office to Jeju Airport (departure 16:35 or the next one)",
-     "notes": "Return shuttle details are NOT CONFIRMED (the official page could not be read from here): check its boarding place, frequency and last departure. Fallback: a taxi (earlier research: roughly 9,000 KRW, 10-20 minutes; hold Cobae, taxis rarely have child seats; ask the office to call one)."
+     "start": "16:40",
+     "title": "Jeju Angelcar shuttle from the office to Jeju Airport (16:40; fallback 17:00)",
+     "notes": "Office departure timetable (Marvin's screenshot of the Angelcar page, 13 Dec 2026): departures at :00, :20 and :40 every hour, except 11:00 and 11:30, and 17:00 and 17:30 (shown in orange, so about every 30 minutes then). Afternoon: 15:00, 15:20, 15:40, 16:00, 16:20, 16:40, 17:00, 17:30, 18:00, 18:20. The car must be back by 16:30, so 16:40 leaves only about 10 minutes for the return check: if it runs over, take 17:00 (airport about 17:10, still 2.5 hours before the 19:45 flight). Avoid 17:30. The screenshot does not show the boarding spot or the ride time (third-party listings say 5-10 minutes): confirm at the office when you return the car. Fallback: a taxi (earlier research: roughly 9,000 KRW, 10-20 minutes; hold Cobae)."
     },
     {
      "type": "transport",
      "start": "17:00",
-     "title": "Check in, security, immigration"
+     "title": "Check in, security, immigration",
+     "notes": "About 16:50 if you take the 16:40 shuttle, about 17:10 if you take the 17:00 one."
     },
     {
      "type": "transport",
@@ -526,7 +527,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Read the Angelcar shuttle page (jejuangeltour.com guide/shuttle) and confirm: boarding place at the airport, shuttle times on 27 Dec, and the return shuttle from the office to the airport on 30 Dec (boarding place, frequency, last departure, how early to return the car)",
+   "text": "Angelcar shuttle: the Day 4 office-to-airport timetable is known (16:40, 17:00). Still confirm on the page: the airport boarding spot and the shuttle timetable from the airport to the office on 27 Dec, and where the return shuttle boards at the office",
    "due": "2026-12-16"
   }
  ]
