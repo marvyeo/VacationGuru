@@ -387,8 +387,8 @@
     {
      "type": "transport",
      "start": "13:10",
-     "title": "Drive to Chilseong-ro Shopping Town, Jeju City (or E-Mart / Lotte Mart near the hotel)",
-     "notes": "Drive time and parking NOT CHECKED. Chilseong-ro is the old downtown shopping street (around Gwandeok-ro and Jungang-ro); shops close around 22:00 one by one. If you would rather stay near the hotel, use E-Mart Sinjeju or Lotte Mart Jeju instead."
+     "title": "Drive to Chilseong-ro Shopping Town, Jeju City (about 15 minutes), or E-Mart / Lotte Mart near the hotel",
+     "notes": "15 minutes per Marvin (13 Dec). Parking in the old downtown NOT CHECKED. Chilseong-ro is the old downtown shopping street (around Gwandeok-ro and Jungang-ro); shops close around 22:00 one by one. If you would rather stay near the hotel, use E-Mart Sinjeju or Lotte Mart Jeju instead."
     },
     {
      "type": "shopping",
@@ -399,8 +399,8 @@
     {
      "type": "dining",
      "start": "14:50",
-     "title": "Cafe to chill: Jejubub bakery (location NOT FOUND)",
-     "notes": "No listing found for \"Jejubub\" (the nearest hit was 제주제빵소 in Aewol, which is a long way from Jeju City). Give me the Korean name or address. Allow about 50 minutes, then leave for the car return by 15:50; check the drive from the cafe to the Angelcar office."
+     "title": "Cafe to chill: Bub Bakery (bubbakery.co.kr), location to confirm",
+     "notes": "Website given by Marvin: https://bubbakery.co.kr/. It could not be opened from the planning session (network blocked) and no web listing was found, so its Jeju branch address, hours and the drive from Chilseong-ro are NOT CHECKED. Marvin to paste the address and hours. Allow about 50 minutes, then leave for the car return by 15:50; check the drive from the cafe to the Angelcar office."
     },
     {
      "type": "transport",
@@ -635,7 +635,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Day 4: find \"Jejubub bakery\" (Korean name or address), check the drive to Chilseong-ro Shopping Town and from there or the cafe to the Angelcar office",
+   "text": "Day 4: check Bub Bakery (bubbakery.co.kr) in Naver Map: Jeju branch address, hours on 30 Dec, the drive from Chilseong-ro, and from the cafe to the Angelcar office (the Chilseong-ro drive from the hotel is 15 minutes, checked)",
    "due": "2026-12-20"
   }
  ]
