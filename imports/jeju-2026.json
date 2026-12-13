@@ -393,20 +393,26 @@
     {
      "type": "shopping",
      "start": "13:30",
-     "title": "Final shopping: Chilseong-ro Shopping Town (or E-Mart / Lotte Mart)",
+     "title": "Final shopping: Chilseong-ro Shopping Town (or E-Mart / Lotte Mart), about 1 hour",
      "notes": "Chilseong-ro shop hours differ by shop (about 10:00 to 22:00): sneakers, discount shoe shops and brand stores. Hallabong and tangerine sweets at E-Mart or Dongmun Market if you prefer. About 1 hour 15 minutes."
+    },
+    {
+     "type": "transport",
+     "start": "14:35",
+     "title": "Drive to Bub Bakery (about 15 minutes)",
+     "notes": "15 minutes per Marvin (13 Dec)."
     },
     {
      "type": "dining",
      "start": "14:50",
-     "title": "Cafe to chill: Bub Bakery (open 08:00-21:00)",
-     "notes": "Hours from Marvin (13 Dec): 08:00-21:00. Naver Map link from Marvin: https://naver.me/FRosQtNu (could not be opened from the planning session). Street address and the drive from Chilseong-ro and to the Angelcar office are NOT CHECKED. Allow about 50 minutes, then leave for the car return by 15:50."
+     "title": "Cafe to chill: Bub Bakery (open 08:00-21:00), about 1 hour",
+     "notes": "Hours from Marvin (13 Dec): 08:00-21:00. Naver Map link from Marvin: https://naver.me/FRosQtNu (could not be opened from the planning session). 15 minutes from Chilseong-ro and 5 minutes from the Angelcar office, per Marvin. Street address not recorded."
     },
     {
      "type": "transport",
      "start": "15:50",
-     "title": "Drive to the Jeju Angelcar office via a petrol station and return the car by 16:30",
-     "notes": "Hotel to office not checked as the starting point today (you start from the cafe). Refuel first if the contract needs a full tank (policy not confirmed). Check the car for damage with the staff, and take all bags and the child seat out."
+     "title": "Refuel, then drive to the Jeju Angelcar office (5 minutes from Bub Bakery) and return the car by 16:30",
+     "notes": "Bub Bakery to the office is 5 minutes per Marvin (13 Dec). Add about 10 minutes for refuelling if the contract needs a full tank (policy not confirmed; petrol station location not checked). Leaving at 15:50 gives about 20 minutes of margin before 16:30, so the 16:20 shuttle is also possible. Check the car for damage with the staff, and take all bags and the child seat out."
     },
     {
      "type": "transport",
@@ -635,7 +641,7 @@
   },
   {
    "group": "Check closer to the day",
-   "text": "Day 4: check the drive from Chilseong-ro to Bub Bakery and from the cafe to the Angelcar office (Bub Bakery is open 08:00-21:00, from Marvin)",
+   "text": "Day 4: find a petrol station on the way from Bub Bakery to the Angelcar office, and confirm the fuel policy (all Day 4 drives are checked)",
    "due": "2026-12-20"
   }
  ]
